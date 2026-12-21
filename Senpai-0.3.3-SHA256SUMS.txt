@@ -1,2 +1,0 @@
-c7da9a3d01d855f21a8ce51a52ca59fdaebd6fdc879834b1aba807b209179ef9  Senpai-0.3.3-windows-arm64.zip
-7cf5ef2d69ba9fdbdb721388cb2b12d5d16fe8a12f5192dfb851b752b3b62791  Senpai-0.3.3-windows-x64.zip

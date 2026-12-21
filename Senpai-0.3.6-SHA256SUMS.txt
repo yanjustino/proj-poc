@@ -1,0 +1,3 @@
+9bfd187470be1d918466c8674d75ee0d402e82160f1823b544a4da6faa4eb5c9  Senpai-0.3.6-windows-arm64.zip
+dc16e4d701ac44f3fa6e7e36cf837dec84af5f21fca4775e25e2c4a79269b1ee  Senpai-0.3.6-windows-x64.zip
+4991d72e68a30d8f86ca2f1a95593a4308c992b5d47f70c392ca3f74be5e6592  Senpai-0.3.6-macos-arm64.dmg
