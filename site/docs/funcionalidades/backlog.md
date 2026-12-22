@@ -1,0 +1,111 @@
+---
+sidebar_position: 7
+title: Backlog (Features)
+description: Gerar o backlog, aprovar features, acompanhar histórias e planos, a Definition of Ready e a reconciliação.
+---
+
+# Backlog (Features)
+
+O backlog mora na aba **Features** da área de trabalho. No Dot, a mesma informação aparece na seção **Backlog** (tecla <kbd>5</kbd>). Features e histórias ganham critérios de aceite e um plano de implementação para cada uma.
+
+## Antes do desenho pronto: o diagnóstico
+
+Enquanto o desenho não está pronto, a aba Features mostra um diagnóstico do que falta e os botões **Gerar backlog** e **Ver a arquitetura**.
+
+<Tela src="/img/telas/dot-backlog.webp" legenda="O diagnóstico no Dot: o que bloqueia a geração e o que é recomendado, cada um com o atalho para resolver." />
+
+O veredito é um destes:
+
+- **Ainda não pode virar backlog**: há itens que bloqueiam.
+- **Aguarde o que está em andamento.**
+- **Pode gerar o backlog**, *mas N itens deixariam o backlog melhor.*
+- **Tudo pronto para gerar o backlog.**
+
+Cada item tem uma etiqueta: **Bloqueia**, **Recomendado**, **Em andamento** ou **OK**.
+
+| Bloqueia | Recomendado |
+| --- | --- |
+| Documentos não processados | Base técnica com mudanças não aplicadas |
+| Processamento interrompido | Conformidade do desenho C4 (com **Corrigir**) |
+| Sugestões pendentes | Lacunas do desenho |
+| Nome do sistema | DER não gerado ou desatualizado |
+| Contêineres | Mapa de contextos não gerado ou desatualizado |
+| Repositório (AS-IS) | Módulos não definidos |
+| Evolução | Requisitos sem visão dinâmica |
+| Decisões arquiteturais | Visões dinâmicas desatualizadas; relações que faltam no desenho |
+
+Cada linha tem o botão que resolve: **Revisar**, **Corrigir**, **Gerar mapa**, **Gerar visões**, **Abrir a Evolução** e outros.
+
+:::tip Recomendações valem a pena
+
+Sem mapa de contextos, o backlog não sabe em que módulo cada item mexe. Sem visão dinâmica, não sabe por quais contêineres o requisito passa.
+
+:::
+
+## Gerar o backlog
+
+Clique em **Desenho pronto → Gerar backlog** na aba Arquitetura ou em **Gerar backlog** na aba Features. Durante a geração, o painel do roteiro mostra todas as features planejadas e **N de T prontas**, cada uma como *pronta*, *detalhando*, *na fila* ou *grava no fim*.
+
+## A lista de features
+
+O cabeçalho resume o backlog: quantas histórias, quantas com plano e quantas prontas para entrega. Ali ficam o botão **Pacote de handoff** e a busca (*Buscar por código ou título — FT004, US002…*).
+
+Os filtros seguem o funil: **Em revisão**, **Sem histórias**, **Sem plano**, **Bloqueadas**, **Prontas para entrega**, **Implementadas** e **Fora do backlog**. As features se agrupam em **Pendentes**, **Em aprovação**, **Aprovadas**, **Rejeitadas** e **Obsoletas**.
+
+## Aprovar as features
+
+As features chegam **pendentes**.
+
+1. Abra cada feature e leia.
+2. Clique em **Aprovar**, ou em **Rejeitar** com o motivo (*Por que esta feature não deve seguir?*). **Reabrir** desfaz.
+3. Para várias de uma vez, use **Aprovar N**.
+
+Aprovar uma feature gera as histórias dela e, para cada história, o plano. Também dá para disparar à mão: **Gerar histórias →**, **Gerar plano →** e **Atualizar**.
+
+## Histórias e Definition of Ready
+
+Cada história mostra um selo de prontidão. A conferência é feita pelo Senpai, sem IA.
+
+| Selo | Significa |
+| --- | --- |
+| **pronta p/ dev** | Pode ir para o desenvolvimento. |
+| **pronta, c/ ressalvas** | Pode ir, mas há lacunas, questões em aberto ou dependência de uma história que não está pronta. |
+| **sem plano** | Falta o plano de implementação. |
+| **bloqueada · N** | Há N bloqueios: sem plano, aviso de conformidade ou spike não concluído. |
+| **implementada** | Já foi entregue. |
+
+As dúvidas que os requisitos e os atributos deixaram sem resposta aparecem em **Questões abertas** da feature afetada. Uma decisão respondida com *Ainda não sei* numa evolução também chega como pergunta, e não como critério de aceite.
+
+### Critérios de aceite e planos
+
+Os critérios de aceite ficam na história e saem no `spec.md` do handoff, com os cenários em Gherkin. O plano traz componentes afetados, decisões aplicáveis, dados, fluxo principal, tratamento de erros, segurança, observabilidade, estratégia de testes, riscos e a lista de tarefas.
+
+### Dependências
+
+A linha mostra **depende de** com as histórias necessárias, e um ✓ quando a dependência já foi implementada. Um ciclo aparece como **⇄ ciclo**. O mapa das dependências se chama **Roteiro de entrega**.
+
+## Mudar uma feature ou história
+
+Features e histórias não têm formulário de edição. No painel de leitura:
+
+- **Regerar** gera outra versão a partir do contexto atual, sem pedido de mudança.
+- **Pedir mudança** abre o chat no modo Agente. Veja [Chat e Ideias](chat-e-ideias.md#modo-agente).
+
+Numa história, **Anexar arquivo** guarda complementos que vão junto no handoff.
+
+## Reconciliar o backlog
+
+Quando a arquitetura muda depois do backlog, por exemplo com uma fonte nova, a aba mostra a faixa **A arquitetura mudou depois do backlog**, com o resumo do que mudou e quantas features isso toca.
+
+1. Clique em **Reconciliar backlog**. O Senpai monta o **Plano de mudança do backlog**.
+2. Revise os grupos: features novas, alteradas e obsoletas; histórias novas, alteradas e obsoletas; planos a refazer; retrabalhos de histórias já implementadas.
+3. Desmarque o que não quiser. Se precisar, escreva um ajuste e clique em **Pedir ajuste no plano**.
+4. Clique em **Aplicar N selecionados**, ou em **Descartar**.
+
+Uma feature desatualizada também mostra o atalho **Reconciliar** na própria linha.
+
+:::info Numa evolução, o backlog espera a mudança
+
+Em projetos de evolução, a geração do backlog fica bloqueada até existir o mapa do impacto e as suas decisões chegarem ao desenho. Veja [Evolução](evolucao.md#a-trava-do-backlog).
+
+:::

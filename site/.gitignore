@@ -1,0 +1,7 @@
+# Dependências e saídas do Docusaurus
+/node_modules
+/build
+/.docusaurus
+/.cache-loader
+.DS_Store
+npm-debug.log*

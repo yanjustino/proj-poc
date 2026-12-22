@@ -1,0 +1,382 @@
+/*
+ * Tema do site do Senpai.
+ * As cores seguem a apresentação animada: fundo quase preto, laranja do Dot
+ * e verde de "pronto". O tema claro usa o creme do logotipo.
+ */
+
+:root {
+  --senpai-laranja: #ff7a1a;
+  --senpai-laranja-claro: #ffa766;
+  --senpai-verde: #2fbf86;
+  --senpai-amarelo: #f5c542;
+  --senpai-vermelho: #f0616d;
+  --senpai-creme: #fdf8ef;
+
+  --ifm-color-primary: #c4520c;
+  --ifm-color-primary-dark: #b04a0b;
+  --ifm-color-primary-darker: #a7450a;
+  --ifm-color-primary-darkest: #893909;
+  --ifm-color-primary-light: #d85a0d;
+  --ifm-color-primary-lighter: #e25e0e;
+  --ifm-color-primary-lightest: #f07a30;
+
+  --ifm-background-color: #faf9f5;
+  --ifm-background-surface-color: #ffffff;
+  --ifm-font-color-base: #1d1f23;
+  --ifm-color-emphasis-300: #e2dfd6;
+
+  --ifm-font-family-base: 'Inter Tight Variable', 'Inter Tight', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-family-monospace: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ifm-font-size-base: 16.5px;
+  --ifm-line-height-base: 1.68;
+  --ifm-heading-font-weight: 700;
+  --ifm-code-font-size: 88%;
+  --ifm-global-radius: 10px;
+  --ifm-navbar-height: 64px;
+  --ifm-navbar-shadow: none;
+  --ifm-toc-border-color: transparent;
+  --ifm-menu-link-padding-vertical: 0.42rem;
+
+  --docusaurus-highlighted-code-line-bg: rgba(196, 82, 12, 0.1);
+
+  --senpai-borda: rgba(20, 22, 26, 0.09);
+  --senpai-cartao: #ffffff;
+  --senpai-texto-suave: #5d6470;
+  --senpai-sombra: 0 1px 2px rgba(16, 18, 22, 0.05), 0 12px 32px -12px rgba(16, 18, 22, 0.14);
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --ifm-color-primary: #ff7a1a;
+  --ifm-color-primary-dark: #ff6c00;
+  --ifm-color-primary-darker: #f26600;
+  --ifm-color-primary-darkest: #c75400;
+  --ifm-color-primary-light: #ff8a36;
+  --ifm-color-primary-lighter: #ff9442;
+  --ifm-color-primary-lightest: #ffa766;
+
+  --ifm-background-color: #07090d;
+  --ifm-background-surface-color: #0c1016;
+  --ifm-font-color-base: #e6eaef;
+  --ifm-color-emphasis-300: #232b36;
+  --ifm-footer-background-color: #05070a;
+  --ifm-navbar-background-color: rgba(7, 9, 13, 0.72);
+
+  --docusaurus-highlighted-code-line-bg: rgba(255, 122, 26, 0.14);
+
+  --senpai-borda: rgba(255, 255, 255, 0.08);
+  --senpai-cartao: #0e131a;
+  --senpai-texto-suave: #9aa4b0;
+  --senpai-sombra: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(255, 122, 26, 0.28);
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.022em;
+}
+
+.markdown h1:first-child {
+  font-size: clamp(2.1rem, 3.4vw, 2.75rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 0.6rem;
+}
+
+.markdown > h2 {
+  margin-top: 2.6rem;
+  padding-top: 0.2rem;
+}
+
+.markdown > p:first-of-type {
+  font-size: 1.12rem;
+  color: var(--senpai-texto-suave);
+}
+
+/* Barra de navegação de vidro */
+.navbar {
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid var(--senpai-borda);
+}
+
+html[data-theme='light'] .navbar {
+  --ifm-navbar-background-color: rgba(250, 249, 245, 0.78);
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: 1.15rem;
+}
+
+.navbar__logo {
+  height: 30px;
+  margin-right: 0.6rem;
+}
+
+.navbar__link {
+  font-weight: 500;
+}
+
+.navbar-versao {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.18rem 0.6rem !important;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 122, 26, 0.45);
+  color: var(--ifm-color-primary) !important;
+  margin-right: 0.4rem;
+}
+
+.navbar-versao:hover {
+  background: rgba(255, 122, 26, 0.1);
+  text-decoration: none;
+}
+
+.navbar-github {
+  width: 36px;
+  height: 36px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.navbar-github::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  background-color: var(--ifm-navbar-link-color);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.navbar-github:hover::before {
+  background-color: var(--ifm-color-primary);
+}
+
+/* Barra de anúncio */
+.theme-announcement-bar {
+  background: linear-gradient(90deg, #1a0f07, #2a1406 50%, #1a0f07) !important;
+  border-bottom: 1px solid rgba(255, 122, 26, 0.25);
+  font-size: 0.92rem;
+}
+
+.theme-announcement-bar a {
+  color: #ffa766;
+  font-weight: 600;
+}
+
+/* Barra lateral */
+.theme-doc-sidebar-container {
+  border-right: 1px solid var(--senpai-borda) !important;
+}
+
+.menu {
+  font-size: 0.94rem;
+  font-weight: 500;
+}
+
+.menu__list-item-collapsible > .menu__link--sublist,
+.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--senpai-texto-suave);
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  background: rgba(255, 122, 26, 0.1);
+  box-shadow: inset 2px 0 0 var(--ifm-color-primary);
+  border-radius: 0 8px 8px 0;
+}
+
+/* Conteúdo */
+.markdown a:not(.card-link) {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 122, 26, 0.4);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+.markdown a:hover {
+  text-decoration-color: var(--ifm-color-primary);
+}
+
+.markdown strong {
+  font-weight: 650;
+}
+
+kbd {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.82em;
+  padding: 0.1em 0.45em;
+  border-radius: 6px;
+  border: 1px solid var(--senpai-borda);
+  border-bottom-width: 2px;
+  background: var(--senpai-cartao);
+  box-shadow: none;
+}
+
+.markdown table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--senpai-borda);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+.markdown table thead tr {
+  background: var(--senpai-cartao);
+  border-bottom: 0;
+}
+
+.markdown table th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--senpai-texto-suave);
+  text-align: left;
+}
+
+.markdown table th,
+.markdown table td {
+  border: 0;
+  border-bottom: 1px solid var(--senpai-borda);
+  padding: 0.7rem 0.95rem;
+}
+
+.markdown table tr:last-child td {
+  border-bottom: 0;
+}
+
+.markdown table tr:nth-child(2n) {
+  background: transparent;
+}
+
+code {
+  border: 1px solid var(--senpai-borda);
+  background: var(--senpai-cartao);
+  border-radius: 6px;
+  padding: 0.08rem 0.35rem;
+}
+
+.theme-code-block {
+  border: 1px solid var(--senpai-borda);
+  box-shadow: none;
+}
+
+/* Avisos */
+.theme-admonition {
+  border-radius: 12px;
+  border: 1px solid var(--senpai-borda);
+  border-left-width: 3px;
+  box-shadow: none;
+  background: var(--senpai-cartao);
+  color: var(--ifm-font-color-base);
+}
+
+.theme-admonition a {
+  color: var(--ifm-color-primary);
+}
+
+.alert--info {
+  border-left-color: #5b8def;
+}
+
+.alert--success {
+  border-left-color: var(--senpai-verde);
+}
+
+.alert--warning {
+  border-left-color: var(--senpai-amarelo);
+}
+
+.alert--danger {
+  border-left-color: var(--senpai-vermelho);
+}
+
+.alert--secondary {
+  border-left-color: var(--senpai-laranja);
+}
+
+/* Paginação e TOC */
+.pagination-nav__link {
+  border-radius: 12px;
+  border-color: var(--senpai-borda);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--ifm-color-primary);
+  transform: translateY(-1px);
+}
+
+.table-of-contents__link--active {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}
+
+.table-of-contents {
+  font-size: 0.86rem;
+}
+
+/* Rodapé */
+.footer {
+  border-top: 1px solid var(--senpai-borda);
+}
+
+.footer--dark {
+  --ifm-footer-background-color: #05070a;
+}
+
+.footer__title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9aa4b0;
+}
+
+.footer__copyright {
+  font-size: 0.85rem;
+  color: #6c7580;
+}
+
+/* Busca local */
+.navbar__search-input {
+  border-radius: 10px;
+  border: 1px solid var(--senpai-borda);
+  background-color: var(--senpai-cartao);
+}
+
+/* Cartões usados dentro das páginas (DocCardList) */
+.card {
+  border-radius: 14px;
+}
+
+article .card {
+  border: 1px solid var(--senpai-borda);
+  box-shadow: none;
+  background: var(--senpai-cartao);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+article .card:hover {
+  border-color: var(--ifm-color-primary);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,196 @@
+/* As três vozes */
+
+.vozes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.6rem 0 2rem;
+}
+
+.voz {
+  padding: 1.15rem 1.15rem 1rem;
+  border-radius: 14px;
+  border: 1px solid var(--senpai-borda);
+  background: var(--senpai-cartao);
+}
+
+.vozIcone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 122, 26, 0.3);
+  background: rgba(255, 122, 26, 0.08);
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.8rem;
+}
+
+.vozQuem {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--senpai-texto-suave);
+}
+
+.vozDiz {
+  margin-top: 0.15rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.vozDetalhe {
+  margin: 0.55rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--senpai-texto-suave);
+}
+
+/* O fluxo em seis etapas */
+
+.fluxo {
+  list-style: none;
+  counter-reset: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.6rem 0 2rem;
+  padding: 0;
+}
+
+.fluxo > .etapa {
+  position: relative;
+  margin: 0;
+}
+
+/* Seta entre as etapas da mesma linha. */
+.etapa:not(:nth-child(3n))::after {
+  content: '';
+  position: absolute;
+  top: 1.55rem;
+  right: -0.72rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-top: 2px solid rgba(255, 122, 26, 0.55);
+  border-right: 2px solid rgba(255, 122, 26, 0.55);
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+.etapaLink {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  height: 100%;
+  padding: 1rem 1rem 0.9rem;
+  border-radius: 14px;
+  border: 1px solid var(--senpai-borda);
+  background: var(--senpai-cartao);
+  color: inherit;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+/* Vence o sublinhado dos links da página (.markdown a). */
+.fluxo > .etapa > a.etapaLink,
+.fluxo > .etapa > a.etapaLink:hover {
+  text-decoration: none;
+}
+
+.etapaLink:hover {
+  color: inherit;
+  border-color: rgba(255, 122, 26, 0.5);
+  transform: translateY(-2px);
+}
+
+.etapaTopo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #1a120d;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.titulo {
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.faz {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--senpai-texto-suave);
+}
+
+.papeis {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.papel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--senpai-texto-suave);
+}
+
+.papel svg {
+  flex: 0 0 auto;
+  color: var(--senpai-texto-suave);
+}
+
+.papelVoce svg {
+  color: var(--ifm-color-primary);
+}
+
+.sai {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--senpai-borda);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.sai span {
+  margin-right: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+}
+
+@media (max-width: 996px) {
+  .fluxo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .etapa::after {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .vozes,
+  .fluxo {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,35 @@
+.tela {
+  margin: 1.8rem 0 2.2rem;
+}
+
+.estreita {
+  max-width: 640px;
+}
+
+.moldura {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--senpai-borda);
+  background: #07090d;
+  box-shadow: var(--senpai-sombra);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.moldura:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 30px 70px -30px rgba(255, 122, 26, 0.35);
+}
+
+.moldura img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tela figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.86rem;
+  color: var(--senpai-texto-suave);
+  text-align: center;
+}
