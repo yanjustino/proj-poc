@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Instalação
-description: Como baixar, instalar, abrir e atualizar o Senpai 0.3.7 no Windows, no Mac e no Linux.
+description: Como baixar, instalar, abrir e atualizar o Senpai 0.3.9 no Windows, no Mac e no Linux.
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # Instalação
 
-O Senpai 0.3.7 tem pacotes para Windows, Mac e Linux. Ele abre direto, sem conta e sem chave de ativação.
+O Senpai tem pacotes para Windows, Mac e Linux. A versão mais nova é a 0.3.9, nos três sistemas. Ele abre direto, sem conta e sem chave de ativação.
 
 ## Baixe o pacote
 
@@ -33,7 +33,9 @@ Não há pacote para Mac com processador Intel.
 2. Abra o `Senpai.exe`.
 3. Se aparecer **O Windows protegeu o computador**, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o executável não tem assinatura de desenvolvedor.
 
-O Dot aparece como uma pequena barra preta no centro do topo do monitor.
+O Dot já começa aberto no topo da tela. Recolhido, ele fica no ícone do Senpai na **bandeja**, perto do relógio, e um clique no ícone o abre de novo. No Windows 11, o ícone novo costuma ficar escondido dentro da seta **^**: arraste-o para a barra para deixá-lo à vista.
+
+Quem prefere o Dot recolhido como uma barra preta no topo da tela liga **Notch no topo da tela** nas Configurações do Dot. Veja [O notch no Windows](../funcionalidades/dot.md#o-notch-no-windows).
 
 </TabItem>
 <TabItem value="mac" label="Mac">
@@ -50,8 +52,8 @@ No Mac, o Dot mora na **barra de menus**, como o ícone do Senpai, e já começa
 O pacote é um AppImage pensado para o Red Hat 9. Ele já leva a WebKitGTK 4.1, que o Red Hat 8 e 9 não trazem.
 
 ```bash
-tar -xzf Senpai-0.3.7-linux-x64.tar.gz
-./Senpai-0.3.7-linux-x64/Senpai.AppImage
+tar -xzf Senpai-0.3.9-linux-x64.tar.gz
+./Senpai-0.3.9-linux-x64/Senpai.AppImage
 ```
 
 Em sessão Wayland, o Senpai usa o XWayland sozinho. Sem isso, o Dot não conseguiria ficar no topo da tela e por cima das outras janelas.
@@ -68,20 +70,26 @@ Os projetos ficam fora da pasta do aplicativo, então atualizar não mexe neles.
 
 Feche o Senpai, descompacte o zip novo e troque a pasta antiga pela nova. Os projetos ficam em `%APPDATA%\senpai`.
 
+Quem vem da 0.3.7 ou de antes: a barra preta some do topo da tela, e o Dot recolhido passa a ficar no ícone da bandeja. Para ter a barra de volta, ligue **Notch no topo da tela** nas Configurações do Dot.
+
 </TabItem>
 <TabItem value="mac" label="Mac">
 
 Abra o `.dmg` novo e arraste o Senpai para **Aplicativos**, no lugar do antigo. Os projetos ficam em `~/Library/Application Support/senpai`.
+
+Quem vem da 0.3.7: a barra da área de trabalho ganha o botão **–**, que esconde o Senpai. Ele volta pelo Dock ou pelo ícone na barra de menus.
 
 </TabItem>
 <TabItem value="linux" label="Linux">
 
 Descompacte o pacote novo e abra o AppImage dele. Os projetos ficam em `~/.config/senpai`.
 
+Quem vem da 0.3.7: a barra da área de trabalho ganha o botão **–**, que manda a janela para a barra de tarefas.
+
 </TabItem>
 </Tabs>
 
-Para conferir a versão, olhe o canto direito da barra de baixo da área de trabalho: ela mostra **Senpai 0.3.7**.
+Para conferir a versão, olhe o canto direito da barra de baixo da área de trabalho: ela mostra **Senpai 0.3.9**.
 
 ## Confira o arquivo baixado
 
@@ -91,8 +99,8 @@ A [área de download](download.md#confira-o-arquivo-baixado) mostra o SHA-256 de
 
 O Senpai usa o CLI de um agente de IA instalado no seu computador: Codex, Claude, Devin, Antigravity ou Copilot. Instale e autentique pelo menos um deles antes de processar documentos. Veja [Agentes de IA](../configuracao/agentes.md).
 
-:::note O que a 0.3.7 ainda não testou
+:::note O que ainda não foi testado
 
-Os pacotes de Windows foram conferidos por dentro e num ensaio no navegador, mas não foram abertos num Windows de verdade. O pacote de Linux foi aberto num Red Hat 9 de teste (AlmaLinux 9), não num Red Hat de verdade. Se algo falhar, veja [Solução de problemas](../referencia/problemas.md).
+Os pacotes de Windows da 0.3.9 foram abertos num Windows 11 de teste, numa máquina virtual ARM, com o x64 por emulação. Ainda não foram abertos num PC x64 de verdade. O pacote de Linux foi aberto num Red Hat 9 de teste (AlmaLinux 9), não num Red Hat de verdade. Se algo falhar, veja [Solução de problemas](../referencia/problemas.md).
 
 :::

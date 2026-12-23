@@ -2,7 +2,7 @@ import React, {useEffect, useState} from 'react';
 import clsx from 'clsx';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Icone from '@site/src/components/Icone';
-import {PACOTES, PASTA, VERSAO} from '@site/src/data/pacotes';
+import {PACOTES, caminhoDo} from '@site/src/data/pacotes';
 import styles from './Downloads.module.css';
 
 // Palpite do pacote certo para quem está lendo. Só roda no navegador.
@@ -44,7 +44,7 @@ function Copiar({texto}) {
 }
 
 function Pacote({p, recomendado}) {
-  const url = useBaseUrl(`${PASTA}/${p.arquivo}`);
+  const url = useBaseUrl(caminhoDo(p));
   return (
     <div className={clsx(styles.pacote, recomendado && styles.recomendado, !p.disponivel && styles.indisponivel)}>
       {recomendado && <span className={styles.selo}>Para este computador</span>}
@@ -98,7 +98,7 @@ export default function Downloads() {
   }, []);
 
   return (
-    <div className={styles.grade} aria-label={`Pacotes do Senpai ${VERSAO}`}>
+    <div className={styles.grade} aria-label="Pacotes do Senpai">
       {PACOTES.map((p) => (
         <Pacote key={p.id} p={p} recomendado={p.disponivel && p.id === sugestao} />
       ))}

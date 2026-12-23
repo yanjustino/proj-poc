@@ -9,7 +9,7 @@ description: O Senpai transforma documentos e repositórios em arquitetura C4, b
 
 O Senpai transforma documentos e repositórios em arquitetura C4 e em um backlog de histórias. A entrega é um pacote de handoff com especificações, critérios de aceite, contratos e planos de implementação.
 
-É um aplicativo desktop para Windows, Mac e Linux. Ele mora no topo da tela: no Windows e no Linux, como uma pequena barra preta no centro do monitor; no Mac, como um ícone na barra de menus. Esse é o **Dot**. Um clique no rosto do Senpai e o projeto desce do topo da tela.
+É um aplicativo desktop para Windows, Mac e Linux. Ele mora no topo da tela. Recolhido, fica num ícone: na bandeja do Windows, perto do relógio, ou na barra de menus do Mac. No Linux, fica como uma pequena barra preta no centro do monitor. Esse é o **Dot**. Um clique e o projeto desce do topo da tela.
 
 <Tela src="/img/telas/dot-visao-geral.webp" legenda="O Dot aberto na Visão geral: as quatro etapas do projeto e o próximo passo." />
 

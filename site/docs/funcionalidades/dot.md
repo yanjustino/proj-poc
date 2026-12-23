@@ -12,20 +12,31 @@ O Dot é o Senpai no topo da tela. Recolhido, ele fica fora do caminho. Aberto, 
 
 ## Onde ele fica
 
-| | Windows e Linux | Mac |
-| --- | --- | --- |
-| **Recolhido** | Um notch de 260 × 40 px no centro do topo do monitor, sempre por cima das outras janelas. | O ícone do Senpai na **barra de menus**. A janela some. |
-| **Para abrir** | Clique no rosto do Senpai. | Clique no ícone da barra de menus ou no ícone do **Dock**. |
-| **Ao iniciar o app** | Começa recolhido. | Já começa aberto. |
+| | Windows | Linux | Mac |
+| --- | --- | --- | --- |
+| **Recolhido** | O ícone do Senpai na **bandeja**, perto do relógio. A janela some. | Um notch de 260 × 40 px no centro do topo do monitor, sempre por cima das outras janelas. | O ícone do Senpai na **barra de menus**. A janela some. |
+| **Para abrir** | Clique no ícone da bandeja. | Clique no rosto do Senpai. | Clique no ícone da barra de menus ou no ícone do **Dock**. |
+| **Ao iniciar o app** | Já começa aberto. | Começa recolhido. | Já começa aberto. |
+
+No Windows, o notch é uma opção. Veja [O notch no Windows](#o-notch-no-windows).
 
 Aberto, o Dot tem 806 px de largura e cresce conforme o conteúdo, até o limite da tela.
 
+### O notch no Windows
+
+Até a 0.3.7, o Dot recolhido no Windows era uma barra preta no centro do topo do monitor, sempre por cima das outras janelas, e cobria as abas do navegador. Desde a 0.3.8 ele fica no ícone da bandeja e o topo da tela fica livre.
+
+No Windows 11, o ícone novo costuma ficar escondido dentro da seta **^** da bandeja. Para deixá-lo sempre à vista, arraste-o da seta para a barra.
+
+Para ter a barra preta de volta, abra a engrenagem **Configurações** do Dot e ligue **Notch no topo da tela**, no bloco **Na tela**. A troca vale na hora e continua valendo quando o Senpai é reaberto. Com o notch ligado, o Dot começa recolhido, abre pelo rosto ou pelo ícone da bandeja e volta recolhido da área de trabalho, como no Linux. A opção só existe no Windows.
+
 ## Abrir e recolher
 
-- **Abrir:** clique no rosto. No Mac, clique no ícone da barra de menus.
-- **Recolher:** clique de novo no rosto ou aperte <kbd>Esc</kbd> na tela inicial do Dot. No Mac, o foco do teclado volta para o app que estava na frente.
+- **Abrir:** clique no rosto. No Windows, clique no ícone da bandeja; no Mac, no ícone da barra de menus.
+- **Recolher:** clique de novo no rosto ou no ícone da bandeja ou da barra de menus, ou aperte <kbd>Esc</kbd> na tela inicial do Dot. No Mac, o foco do teclado volta para o app que estava na frente.
 - **Ir para a área de trabalho:** use qualquer botão com o ícone ↗, como **Abrir na área de trabalho**, no rodapé de cada seção.
-- **Voltar da área de trabalho:** clique em **Recolher para o Dot**, o rosto com o texto *Senpai* no centro da barra de título. No Windows e no Linux, o Dot volta recolhido. No Mac, volta aberto.
+- **Voltar da área de trabalho:** clique em **Recolher para o Dot**, o rosto com o texto *Senpai* no centro da barra de título. No Linux, o Dot volta recolhido. No Windows e no Mac, volta aberto; no Windows com o notch ligado, volta recolhido.
+- **Minimizar a área de trabalho:** use o botão **–** na barra de título, ao lado do botão de maximizar. No Windows e no Linux, a janela vai para a barra de tarefas; no Windows, ela também volta pelo ícone da bandeja. No Mac, o Senpai se esconde, como no <kbd>⌘</kbd> <kbd>H</kbd>, e volta pelo ícone do Dock ou da barra de menus.
 
 ## O que o Dot aberto mostra
 
@@ -88,6 +99,8 @@ Com o Dot recolhido, o indicador acompanha a fila de todos os projetos.
 | **!** | Um processamento falhou. Fica até você abrir o Dot. |
 
 No Mac, o indicador aparece ao lado do ícone da barra de menus. Lá, o **!** também avisa quando a conexão com o mhl caiu. Passe o ponteiro sobre o ícone para ler o estado.
+
+No Windows sem o notch, o estado aparece só no texto do ponteiro sobre o ícone da bandeja: o que está processando, se um processamento falhou e se a conexão com o mhl caiu.
 
 ## Os avisos no topo
 

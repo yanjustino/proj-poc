@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Download
-description: Baixe o Senpai 0.3.7 para Windows, Mac ou Linux.
+description: Baixe o Senpai 0.3.9 para Windows, Mac ou Linux.
 ---
 
 import Downloads from '@site/src/components/Downloads';
@@ -10,7 +10,9 @@ import TabItem from '@theme/TabItem';
 
 # Download
 
-**Senpai 0.3.7**, de 22/12/2026. Escolha o pacote do seu computador. Ele abre direto, sem conta e sem chave de ativação.
+**Senpai 0.3.9** para Windows, Mac e Linux. Escolha o pacote do seu computador. Ele abre direto, sem conta e sem chave de ativação.
+
+A 0.3.8 só teve pacotes para Windows, então quem usa Mac ou Linux pula da 0.3.7 direto para a 0.3.9. Veja as [novidades](../referencia/novidades.md).
 
 <Downloads />
 
@@ -30,31 +32,31 @@ Cada pacote tem um SHA-256, mostrado no cartão dele. Calcule o do arquivo baixa
 <TabItem value="windows" label="Windows" default>
 
 ```powershell
-Get-FileHash .\Senpai-0.3.7-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Senpai-0.3.9-windows-x64.zip -Algorithm SHA256
 ```
 
 </TabItem>
 <TabItem value="mac" label="Mac">
 
 ```bash
-shasum -a 256 Senpai-0.3.7-macos-arm64.dmg
+shasum -a 256 Senpai-0.3.9-macos-arm64.dmg
 ```
 
 </TabItem>
 <TabItem value="linux" label="Linux">
 
 ```bash
-sha256sum Senpai-0.3.7-linux-x64.tar.gz
+sha256sum Senpai-0.3.9-linux-x64.tar.gz
 ```
 
 </TabItem>
 </Tabs>
 
-No Mac e no Linux, dá para conferir com a [lista de somas](pathname:///downloads/0.3.7/Senpai-0.3.7-SHA256SUMS.txt). Baixe a lista para a mesma pasta do pacote e rode:
+No Mac e no Linux, dá para conferir com a [lista de somas](pathname:///downloads/0.3.9/Senpai-0.3.9-SHA256SUMS.txt). Baixe a lista para a mesma pasta do pacote e rode:
 
 ```bash
-shasum -a 256 -c --ignore-missing Senpai-0.3.7-SHA256SUMS.txt   # Mac
-sha256sum -c --ignore-missing Senpai-0.3.7-SHA256SUMS.txt       # Linux
+shasum -a 256 -c --ignore-missing Senpai-0.3.9-SHA256SUMS.txt   # Mac
+sha256sum -c --ignore-missing Senpai-0.3.9-SHA256SUMS.txt       # Linux
 ```
 
 A resposta deve ser o nome do pacote seguido de `OK`. O `--ignore-missing` pula os pacotes que você não baixou.

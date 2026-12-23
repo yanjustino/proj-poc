@@ -44,7 +44,7 @@ const RECURSOS = [
     icone: 'tela',
     titulo: 'O Dot, no topo da tela',
     texto:
-      'Um clique no rosto do Senpai e o projeto desce do notch: visão geral, documentos, requisitos, arquitetura e backlog, com o próximo passo sempre à vista.',
+      'Um clique no Senpai e o projeto desce do topo da tela: visão geral, documentos, requisitos, arquitetura e backlog, com o próximo passo sempre à vista.',
     to: '/docs/funcionalidades/dot',
     imagem: '/img/telas/dot-visao-geral.webp',
     grande: true,
@@ -128,23 +128,23 @@ const RECURSOS = [
 
 const NOVIDADES = [
   {
-    titulo: 'O backlog espera a mudança',
-    texto:
-      'Numa evolução, Features, Arquitetura e Dot só liberam o backlog depois que o mapa de impacto existe e as decisões chegaram ao desenho.',
+    titulo: 'Motor mhl v3.11.0',
+    texto: 'O motor que roda os workflows lê tudo mais rápido e dá as mesmas respostas. O rodapé do Dot mostra a versão.',
   },
   {
-    titulo: 'O chat conhece a evolução',
+    titulo: 'Da 0.3.8: o topo da tela fica livre',
     texto:
-      'O chat de Ideias e o painel de Chat recebem a etapa, as mudanças confirmadas e o que falta decidir, e citam arquivo:linha do código.',
+      'No Windows, o Dot recolhido fica no ícone da bandeja, como na barra de menus do Mac. Quem prefere a barra preta no topo liga o notch nas Configurações.',
   },
   {
-    titulo: 'Referência ou mudança, você escolhe',
+    titulo: 'Da 0.3.8: seletor na frente e Minimizar',
     texto:
-      'Ao enviar um texto para Documentos, diga se ele descreve a mudança ou é só referência. E descreva a mudança conversando.',
+      'No Windows, o seletor de arquivos abre inteiro, na frente do Dot. E a área de trabalho ganhou o botão –, que na 0.3.9 chega ao Mac e ao Linux.',
   },
   {
-    titulo: 'Pacote para Linux',
-    texto: 'Um AppImage para Linux x64, pensado para o Red Hat 9, com a WebKit que o sistema não traz. No Mac, o Dot vira ícone da barra de menus.',
+    titulo: 'Da 0.3.7: evolução e Linux',
+    texto:
+      'Numa evolução, o backlog só sai depois que a mudança chega ao desenho, e o chat conhece a evolução. E o Senpai ganhou um pacote para Linux.',
   },
 ];
 
@@ -289,10 +289,10 @@ function Novidades() {
       <div className={clsx('container', styles.novidades)}>
         <div className={styles.novidadesIntro}>
           <span className={styles.rotulo}>Novo na {versao}</span>
-          <h2>Uma evolução só vira backlog quando a mudança chega ao desenho.</h2>
+          <h2>Um motor mais rápido, as mesmas respostas.</h2>
           <p>
-            A {versao} fecha o caminho próprio para evoluir um sistema que já existe e leva o Senpai ao Linux. Projetos
-            “Criar algo novo” funcionam como antes.
+            A {versao} troca o motor mhl no Windows, no Mac e no Linux, e mantém tudo da 0.3.8, que tirou o Dot do
+            caminho no Windows.
           </p>
           <Link className={styles.botaoSecundario} to="/docs/referencia/novidades">
             Todas as novidades

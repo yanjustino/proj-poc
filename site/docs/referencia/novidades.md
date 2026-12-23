@@ -1,10 +1,40 @@
 ---
 sidebar_position: 2
 title: Novidades
-description: O que mudou no Senpai 0.3.7 e nas versões anteriores da série 0.3.
+description: O que mudou no Senpai 0.3.9 e nas versões anteriores da série 0.3.
 ---
 
 # Novidades
+
+## 0.3.9
+
+*Windows: 22/12/2026. Mac e Linux: 23/12/2026.*
+
+A versão troca o motor mhl da v3.8.0 para a v3.11.0. O motor novo lê os workflows mais rápido e, nos testes, deu os mesmos resultados do anterior. O rodapé do Dot passa a mostrar **mhl v3.11.0**. Tem tudo da 0.3.8.
+
+No Windows, nada muda nas telas. O Mac e o Linux pulam da 0.3.7 para a 0.3.9 e ganham o botão **–** da 0.3.8, que minimiza a área de trabalho. No Mac ele esconde o Senpai, que volta pelo Dock ou pelo ícone na barra de menus. No Linux a janela vai para a barra de tarefas. O resto da 0.3.8 vale só no Windows.
+
+## 0.3.8
+
+*22/12/2026. Só Windows. No Mac e no Linux, o botão **–** chegou com a 0.3.9.*
+
+A versão resolve três queixas de quem usa o Senpai no Windows.
+
+### O topo da tela fica livre
+
+O Dot recolhido não fica mais como uma barra preta no topo da tela, que cobria as abas do navegador. Ele fica no ícone do Senpai na bandeja, perto do relógio, como já era na barra de menus do Mac. Um clique no ícone abre o Dot, que também já começa aberto quando o app inicia.
+
+No Windows 11, o ícone novo costuma ficar escondido dentro da seta **^** da bandeja. Para deixá-lo sempre à vista, arraste-o da seta para a barra.
+
+Quem prefere a barra preta liga **Notch no topo da tela** nas Configurações do Dot. A troca vale na hora e continua valendo quando o Senpai é reaberto. Veja [O Dot](../funcionalidades/dot.md#o-notch-no-windows).
+
+### O seletor de arquivos na frente do Dot
+
+Ao adicionar um arquivo ou escolher uma pasta, o Dot cobria metade do seletor, inclusive o botão de confirmar. Agora o seletor e os avisos do Senpai abrem inteiros, na frente do Dot.
+
+### Minimizar a área de trabalho
+
+A barra da área de trabalho ganhou o botão **–**, ao lado do botão de maximizar. A janela vai para a barra de tarefas e volta em tela cheia pelo botão dela ou pelo ícone do Senpai na bandeja.
 
 ## 0.3.7
 

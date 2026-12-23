@@ -10,7 +10,7 @@ As telas do Senpai usam um vocabulário próprio. Esta página explica cada term
 
 ## As duas superfícies
 
-**Dot.** É o Senpai no topo da tela. Recolhido, é um notch de 260 × 40 px no Windows e no Linux, ou um ícone na barra de menus do Mac. Aberto, mostra o resumo do projeto escolhido em seis seções, aceita arquivos soltos e tem um chat compacto. Veja [O Dot](../funcionalidades/dot.md).
+**Dot.** É o Senpai no topo da tela. Recolhido, é um ícone na bandeja do Windows ou na barra de menus do Mac, e um notch de 260 × 40 px no Linux. No Windows, o notch é uma opção. Aberto, mostra o resumo do projeto escolhido em seis seções, aceita arquivos soltos e tem um chat compacto. Veja [O Dot](../funcionalidades/dot.md).
 
 **Área de trabalho.** É a janela completa, em tela cheia. Cada projeto abre numa aba, com as abas internas **Início**, **Evolução** (só em evolução), **Ideias**, **Documentos**, **Arquitetura**, **Requisitos e decisões**, **Features**, **Logs** e **Compartilhar**. Todo botão do Dot com o ícone ↗ abre a área de trabalho no lugar certo.
 

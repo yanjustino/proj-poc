@@ -11,6 +11,9 @@ description: O que fazer quando o Senpai não abre, não encontra o agente, recu
 **O Windows diz "O Windows protegeu o computador".**
 Clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o executável não tem assinatura de desenvolvedor.
 
+**No Windows, o Dot sumiu do topo da tela.**
+Desde a 0.3.8, o Dot recolhido fica no ícone do Senpai na bandeja, perto do relógio. No Windows 11, o ícone costuma ficar dentro da seta **^**: arraste-o para a barra para deixá-lo à vista. Para ter a barra preta no topo de volta, ligue **Notch no topo da tela** nas Configurações do Dot. Veja [O notch no Windows](../funcionalidades/dot.md#o-notch-no-windows).
+
 **O Mac não abre o app na primeira vez.**
 Abra com o botão direito → **Abrir**. Se ainda bloquear, vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
 
@@ -66,7 +69,7 @@ A aba Features lista o que bloqueia, cada item com o botão que resolve. Os mais
 O item é protegido por uma fonte de mais autoridade, foi editado à mão ou está travado. A mudança virou sugestão em [Requisitos e decisões](../funcionalidades/requisitos-e-decisoes.md#sugestões).
 
 **O chat não cita o código do repositório.**
-Na 0.3.7, o chat lê só os repositórios que vieram de uma pasta local. Repositório que veio por link ainda não entra.
+Por enquanto, o chat lê só os repositórios que vieram de uma pasta local. Repositório que veio por link ainda não entra.
 
 ## O motor
 

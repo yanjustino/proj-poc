@@ -24,7 +24,7 @@ Você precisa do Senpai [instalado](instalacao.md) e de um [agente de IA](../con
 
 ## 1. Abra o Dot e escolha o agente
 
-1. Clique no rosto do Senpai no topo da tela. No Mac, clique no ícone do Senpai na barra de menus.
+1. Abra o Dot. No Windows e no Mac, ele já começa aberto; se estiver recolhido, clique no ícone do Senpai na bandeja, perto do relógio, ou na barra de menus do Mac. No Linux, clique no rosto do Senpai no topo da tela.
 2. Clique na engrenagem **Configurações**.
 3. Em **Agente**, escolha o agente que você usa. A lista só mostra os agentes instalados no computador.
 4. Escolha o **Modelo** e o **Esforço**. Se estiver em dúvida, deixe **Padrão**.

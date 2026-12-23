@@ -1,7 +1,7 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
 
-const VERSAO = '0.3.7';
+const VERSAO = '0.3.9';
 
 // O endereço do GitHub Pages pode ser trocado sem mexer no código:
 // SITE_URL=https://docs.empresa.com.br BASE_URL=/ npm run build
@@ -88,7 +88,7 @@ const config = {
       },
       announcementBar: {
         id: `versao-${VERSAO}`,
-        content: `<b>Senpai ${VERSAO}</b>: numa evolução, o backlog espera a mudança chegar ao desenho, e chegou o pacote para Linux. <a href="${BASE_URL}docs/referencia/novidades">Ver as novidades →</a>`,
+        content: `<b>Senpai ${VERSAO}</b> para Windows, Mac e Linux: motor mhl v3.11.0, mais rápido, e tudo da 0.3.8. <a href="${BASE_URL}docs/referencia/novidades">Ver as novidades →</a>`,
         backgroundColor: '#1a0f07',
         textColor: '#ffd9bd',
         isCloseable: true,
