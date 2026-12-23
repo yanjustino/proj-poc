@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Instalação
-description: Como baixar, instalar, abrir e atualizar o Senpai 0.3.9 no Windows, no Mac e no Linux.
+description: Como baixar, instalar, abrir e atualizar o Senpai 0.3.10 no Windows, no Mac e no Linux.
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # Instalação
 
-O Senpai tem pacotes para Windows, Mac e Linux. A versão mais nova é a 0.3.9, nos três sistemas. Ele abre direto, sem conta e sem chave de ativação.
+O Senpai tem pacotes para Windows, Mac e Linux. A versão mais nova é a 0.3.10, nos três sistemas. Ele abre direto, sem conta e sem chave de ativação.
 
 ## Baixe o pacote
 
@@ -52,8 +52,8 @@ No Mac, o Dot mora na **barra de menus**, como o ícone do Senpai, e já começa
 O pacote é um AppImage pensado para o Red Hat 9. Ele já leva a WebKitGTK 4.1, que o Red Hat 8 e 9 não trazem.
 
 ```bash
-tar -xzf Senpai-0.3.9-linux-x64.tar.gz
-./Senpai-0.3.9-linux-x64/Senpai.AppImage
+tar -xzf Senpai-0.3.10-linux-x64.tar.gz
+./Senpai-0.3.10-linux-x64/Senpai.AppImage
 ```
 
 Em sessão Wayland, o Senpai usa o XWayland sozinho. Sem isso, o Dot não conseguiria ficar no topo da tela e por cima das outras janelas.
@@ -89,7 +89,7 @@ Quem vem da 0.3.7: a barra da área de trabalho ganha o botão **–**, que mand
 </TabItem>
 </Tabs>
 
-Para conferir a versão, olhe o canto direito da barra de baixo da área de trabalho: ela mostra **Senpai 0.3.9**.
+Para conferir a versão, olhe o canto direito da barra de baixo da área de trabalho: ela mostra **Senpai 0.3.10**.
 
 ## Confira o arquivo baixado
 
@@ -101,6 +101,6 @@ O Senpai usa o CLI de um agente de IA instalado no seu computador: Codex, Claude
 
 :::note O que ainda não foi testado
 
-Os pacotes de Windows da 0.3.9 foram abertos num Windows 11 de teste, numa máquina virtual ARM, com o x64 por emulação. Ainda não foram abertos num PC x64 de verdade. O pacote de Linux foi aberto num Red Hat 9 de teste (AlmaLinux 9), não num Red Hat de verdade. Se algo falhar, veja [Solução de problemas](../referencia/problemas.md).
+Os pacotes de Windows da 0.3.10 foram abertos num Windows 11 de teste, numa máquina virtual ARM, com o x64 por emulação. Ainda não foram abertos num PC x64 de verdade. O pacote de Linux foi aberto num Red Hat 9 de teste (AlmaLinux 9), não num Red Hat de verdade. O processamento de vários documentos juntos foi medido com o Codex; com o Devin e o Claude, ainda não. Se algo falhar, veja [Solução de problemas](../referencia/problemas.md).
 
 :::

@@ -47,7 +47,7 @@ Você precisa do Senpai [instalado](instalacao.md) e de um [agente de IA](../con
 2. Selecione os arquivos de `01` a `05` e arraste-os até o Dot.
 3. Quando o Dot disser **Solte para adicionar a Reserva de salas**, solte.
 
-O Senpai copia os arquivos para o projeto, identifica o tipo de cada um e processa um por vez, do mais forte para o mais fraco. A animação mostra o arquivo atual e a etapa. Clique em **Continuar em segundo plano** (ou aperte <kbd>Esc</kbd>) para seguir trabalhando: o rosto do Dot mostra quantos itens faltam, um ✓ ao terminar ou um **!** se algo falhar.
+O Senpai copia os arquivos para o projeto, identifica o tipo de cada um e processa do mais forte para o mais fraco: enquanto um é desenhado, o seguinte já é lido. A animação mostra o arquivo atual e a etapa. Clique em **Continuar em segundo plano** (ou aperte <kbd>Esc</kbd>) para seguir trabalhando: o rosto do Dot mostra quantos itens faltam, um ✓ ao terminar ou um **!** se algo falhar.
 
 :::tip Uma fonte por vez
 

@@ -1,10 +1,26 @@
 ---
 sidebar_position: 2
 title: Novidades
-description: O que mudou no Senpai 0.3.9 e nas versões anteriores da série 0.3.
+description: O que mudou no Senpai 0.3.10 e nas versões anteriores da série 0.3.
 ---
 
 # Novidades
+
+## 0.3.10
+
+*23/12/2026. Windows, Mac e Linux.*
+
+A versão deixa mais curto o processamento de vários documentos. O motor continua o mhl v3.11.0. Tem tudo da 0.3.9.
+
+### Documentos em duas faixas
+
+Antes, cada documento passava pela leitura e depois pelas decisões e pelo desenho, um depois do outro. Agora, quando dois ou mais documentos novos entram juntos, eles vão em duas faixas: enquanto as decisões e o desenho de um documento rodam, a leitura do seguinte já roda ao lado. Cada documento continua sendo desenhado logo depois da própria leitura, então o agente recebe os mesmos pedidos de antes, e só o tempo muda. Num teste com 9 documentos e o Codex, o processamento ficou 25% mais curto.
+
+Um documento sozinho, uma anotação e o **Processar de novo** continuam como antes. Veja [Vários documentos juntos](../funcionalidades/documentos.md#vários-documentos-juntos).
+
+### O andamento na tela
+
+Durante o lote, a aba Documentos mostra duas linhas em processamento: a do documento em leitura, com *Requisitos e atributos de qualidade*, e a do documento em desenho, com *Decisões e desenho C4*. Cada uma conta o próprio tempo. Cada documento vira **Processada** assim que termina, sem esperar os outros. O aviso da aba Arquitetura e o Dot dizem os dois documentos.
 
 ## 0.3.9
 

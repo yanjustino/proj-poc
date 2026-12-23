@@ -98,7 +98,7 @@ A aba **Documentos do projeto** lista as fontes com as colunas **Nome**, **Tipo*
 | **Falhou** | Clique no erro para ver os detalhes. |
 | **Referência** | Fica só para o chat consultar. |
 
-Enquanto processa, a fonte passa pelas etapas *Lendo a fonte*, *Identificando o tipo*, *Requisitos e atributos de qualidade*, *Decisões (ADRs)*, *Desenho C4*, *Aplicando no desenho*, *Mapa de contextos* e *Visões dinâmicas*. Uma fonte longa mostra *parte X de Y*.
+Enquanto processa, a fonte passa pelas etapas *Lendo a fonte*, *Identificando o tipo*, *Requisitos e atributos de qualidade*, *Decisões (ADRs)*, *Desenho C4*, *Aplicando no desenho*, *Mapa de contextos* e *Visões dinâmicas*. Uma fonte longa mostra *parte X de Y*. Num lote, as decisões, o desenho e a aplicação aparecem juntos, como *Decisões e desenho C4*.
 
 ### Ações da linha
 
@@ -122,6 +122,16 @@ A coluna **Tipo** diz o que o documento é. Ela define como ele é lido, o que p
 | Negócio, Técnico, Manual, Pesquisa, Cadastral, Outro | informativa |
 
 Com duas ou mais fontes de uma vez, o Senpai classifica o lote antes e processa da autoridade maior para a menor. Quando uma fonte mais fraca tenta mudar um item que veio de uma mais forte, a mudança vira **sugestão**, que você revisa em [Requisitos e decisões](requisitos-e-decisoes.md#sugestões).
+
+## Vários documentos juntos
+
+Quando dois ou mais documentos novos entram juntos, o Senpai os processa em duas faixas, depois da classificação. Enquanto as decisões e o desenho de um documento rodam, a leitura do seguinte já roda ao lado. Cada documento é desenhado logo depois da própria leitura, e a leitura do seguinte só entra no projeto depois desse desenho. Por isso cada documento vê o mesmo projeto que veria se fosse processado sozinho.
+
+Na tabela, o documento em leitura aparece como **Processando…** com *Requisitos e atributos de qualidade*, e o documento em desenho como **Processando…** com *Decisões e desenho C4*. Cada linha conta o próprio tempo, e cada documento vira **Processada** assim que termina.
+
+Um documento sozinho, uma anotação e o **Processar de novo** seguem um por vez, como antes.
+
+Se o agente parar de responder no meio (acesso vencido, por exemplo), o lote para ali. Os documentos que já tinham começado ficam **Parcial**. Os que nem começaram aparecem como **Falhou**, com o aviso *Não processada*, e podem ser processados de novo depois.
 
 Trocar o tipo de uma fonte já processada pergunta **Reprocessar a fonte?**.
 

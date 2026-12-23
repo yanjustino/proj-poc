@@ -1,7 +1,7 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
 
-const VERSAO = '0.3.9';
+const VERSAO = '0.3.10';
 
 // O endereço do GitHub Pages pode ser trocado sem mexer no código:
 // SITE_URL=https://docs.empresa.com.br BASE_URL=/ npm run build

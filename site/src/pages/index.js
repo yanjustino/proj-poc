@@ -128,7 +128,12 @@ const RECURSOS = [
 
 const NOVIDADES = [
   {
-    titulo: 'Motor mhl v3.11.0',
+    titulo: 'Documentos em duas faixas',
+    texto:
+      'Vários documentos juntos levam menos tempo: enquanto um é desenhado, o seguinte já é lido. A tela mostra os dois, e cada documento fica pronto assim que termina.',
+  },
+  {
+    titulo: 'Da 0.3.9: motor mhl v3.11.0',
     texto: 'O motor que roda os workflows lê tudo mais rápido e dá as mesmas respostas. O rodapé do Dot mostra a versão.',
   },
   {
@@ -140,11 +145,6 @@ const NOVIDADES = [
     titulo: 'Da 0.3.8: seletor na frente e Minimizar',
     texto:
       'No Windows, o seletor de arquivos abre inteiro, na frente do Dot. E a área de trabalho ganhou o botão –, que na 0.3.9 chega ao Mac e ao Linux.',
-  },
-  {
-    titulo: 'Da 0.3.7: evolução e Linux',
-    texto:
-      'Numa evolução, o backlog só sai depois que a mudança chega ao desenho, e o chat conhece a evolução. E o Senpai ganhou um pacote para Linux.',
   },
 ];
 
@@ -289,10 +289,10 @@ function Novidades() {
       <div className={clsx('container', styles.novidades)}>
         <div className={styles.novidadesIntro}>
           <span className={styles.rotulo}>Novo na {versao}</span>
-          <h2>Um motor mais rápido, as mesmas respostas.</h2>
+          <h2>Vários documentos, menos espera.</h2>
           <p>
-            A {versao} troca o motor mhl no Windows, no Mac e no Linux, e mantém tudo da 0.3.8, que tirou o Dot do
-            caminho no Windows.
+            A {versao} processa vários documentos em duas faixas, com os mesmos pedidos ao agente, e mantém o motor
+            mhl v3.11.0 da 0.3.9.
           </p>
           <Link className={styles.botaoSecundario} to="/docs/referencia/novidades">
             Todas as novidades
