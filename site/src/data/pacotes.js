@@ -4,8 +4,8 @@
 // Para uma versão nova: copie os arquivos de dist/ para static/downloads/<versão>/
 // e atualize esta lista (tamanho em MB decimais, SHA-256 do SHA256SUMS).
 
-export const VERSAO = '0.3.10';
-export const DATA = '23/12/2026';
+export const VERSAO = '0.3.13';
+export const DATA = '28/12/2026';
 
 // Onde o arquivo do pacote fica no site.
 export const caminhoDo = (p) => `/downloads/${p.versao}/${p.arquivo}`;
@@ -17,11 +17,11 @@ export const PACOTES = [
     sistema: 'Windows',
     arq: 'x64',
     para: 'Windows 10 ou 11, PC comum',
-    arquivo: 'Senpai-0.3.10-windows-x64.zip',
-    versao: '0.3.10',
+    arquivo: 'Senpai-0.3.13-windows-x64.zip',
+    versao: '0.3.13',
     formato: '.zip',
-    tamanho: '21,7 MB',
-    sha256: '11ded394c4b2d2643eda523bba500a88b941add436a6cd1092b4367c0988ddab',
+    tamanho: '24,4 MB',
+    sha256: 'e340be4b63c61952fe816975b8afbc6ed50adf2be04efe816dd7283a70cbb50d',
     disponivel: true,
   },
   {
@@ -30,11 +30,11 @@ export const PACOTES = [
     sistema: 'Windows',
     arq: 'ARM64',
     para: 'Windows 11 em PC ARM (Snapdragon)',
-    arquivo: 'Senpai-0.3.10-windows-arm64.zip',
-    versao: '0.3.10',
+    arquivo: 'Senpai-0.3.13-windows-arm64.zip',
+    versao: '0.3.13',
     formato: '.zip',
-    tamanho: '20,6 MB',
-    sha256: 'ea22030672367fd06b658cd62691f6b5b06fb71c5e3221ba47d46661d3a906ce',
+    tamanho: '23,0 MB',
+    sha256: 'ca326a9de6d9c1942033ee147ef670c081c4d6efa232be8a58db44a920a1897a',
     disponivel: true,
   },
   {
@@ -43,11 +43,11 @@ export const PACOTES = [
     sistema: 'macOS',
     arq: 'Apple Silicon',
     para: 'Mac com chip M1 ou mais novo',
-    arquivo: 'Senpai-0.3.10-macos-arm64.dmg',
-    versao: '0.3.10',
+    arquivo: 'Senpai-0.3.13-macos-arm64.dmg',
+    versao: '0.3.13',
     formato: '.dmg',
-    tamanho: '19,9 MB',
-    sha256: '2d990ca0a0bdb47e50c27c56c805ed5dbaca28618a94308f37a4b6ec465196ad',
+    tamanho: '22,4 MB',
+    sha256: 'd5bfe6a19e0dfd1725fef71eb96c6f478acad7073ea568927979e2cd428badc8',
     disponivel: true,
   },
   {
@@ -56,11 +56,11 @@ export const PACOTES = [
     sistema: 'Linux',
     arq: 'x64',
     para: 'glibc 2.34 ou mais nova (Red Hat 9)',
-    arquivo: 'Senpai-0.3.10-linux-x64.tar.gz',
-    versao: '0.3.10',
+    arquivo: 'Senpai-0.3.13-linux-x64.tar.gz',
+    versao: '0.3.13',
     formato: '.tar.gz',
-    tamanho: '100 MB',
-    sha256: '04728d30287303b732e6b65121e50f8aab52d7cb69d0e339dac14b76210d589c',
+    tamanho: '102,5 MB',
+    sha256: 'ef21e251b242b35cc2cb7b94b2e4aa6ff667308951277740ef41ac8dcf055974',
     disponivel: true,
   },
 ];

@@ -34,6 +34,17 @@ Há execuções em andamento. Espere terminarem ou cancele antes de trocar.
 **O limite de uso do agente foi atingido.**
 A barra de status avisa a partir de 80%. O bloco **Limites** das configurações diz quando a janela reinicia. Diminua o **Paralelismo** para gastar o limite mais devagar.
 
+## Servidores MCP
+
+**O servidor aparece como Falhou.**
+Na aba Ideias, clique em **MCP** e em **Testar** para ver o erro. "Executável não encontrado" pede o nome certo do programa ou o caminho completo.
+
+**No Linux, um servidor MCP em Python não abre ("No module named 'encodings'").**
+É um defeito dos pacotes até a 0.3.11, corrigido na 0.3.12. Atualize o Senpai.
+
+**O servidor esquece o que foi feito na consulta anterior.**
+Cada consulta abre uma conexão nova. Um servidor que depende de lembrar a anterior não funciona no Senpai.
+
 ## Documentos
 
 **O Senpai recusa uma imagem.**

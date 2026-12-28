@@ -53,6 +53,8 @@ Para decidir:
 
 Se o item não existe mais, o cartão diz *Este item não existe mais. Não há o que aplicar: descarte a sugestão.*
 
+Quando uma fonte pede para remover vários itens pelo mesmo motivo, contra a mesma proteção, as remoções dividem um cartão, como **Remove 3 elementos**. O motivo aparece uma vez, e cada item vem numa linha, com o código e o nome. **Aplicar as 3** e **Descartar as 3** resolvem todas. O **Descartar** de uma linha descarta só aquela remoção, e o item fica.
+
 :::warning Sugestões bloqueiam o backlog
 
 Enquanto houver sugestões pendentes, o desenho não pode ser marcado como pronto.

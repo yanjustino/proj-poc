@@ -14,7 +14,7 @@ Três recursos estendem o que o Senpai sabe e entrega:
 
 ## Servidores MCP
 
-Os servidores MCP ficam na aba **Ideias** de qualquer projeto, no botão **MCP**. O cadastro vale para o app todo, e cada conversa marca os servidores que usa. Funcionam com Codex, Claude e Copilot.
+Os servidores MCP ficam na aba **Ideias** de qualquer projeto, no botão **MCP**. O cadastro vale para o app todo, e cada conversa marca os servidores que usa. Funcionam com qualquer agente: quem fala com o servidor é o Senpai. Cada consulta abre uma conexão nova, então um servidor que depende de lembrar a consulta anterior (um navegador aberto, por exemplo) não funciona aqui.
 
 ### Adicionar um servidor
 
@@ -39,6 +39,21 @@ Cada servidor da lista tem uma caixa para marcar na conversa, o estado e o botã
 | **Falhou** | Não respondeu no último teste. |
 
 O botão **MCP** mostra um ponto colorido e quantos servidores estão marcados. Se um servidor marcado falhou no último teste, o Senpai avisa antes de enviar a mensagem.
+
+### Consultar numa conversa
+
+Quem chama o servidor é o Senpai. O agente só diz o que consultar e escreve a resposta. Há dois jeitos:
+
+- **Escolher a ferramenta:** digite <kbd>/</kbd> na mensagem e escolha uma na lista. Depois diga o que você quer com ela e envie. O agente preenche os argumentos a partir do seu texto, e o Senpai faz a chamada. Se faltar uma informação obrigatória, ele diz qual e não chama nada.
+- **Marcar o servidor:** com a caixa do servidor marcada, o agente decide se precisa consultar e quais ferramentas usar. O Senpai pode fazer mais de uma consulta antes da resposta.
+
+Cada resposta mostra quantas consultas MCP usou. Abra a linha para ver o servidor, a ferramenta e os argumentos de cada uma.
+
+### Permitir uma ação
+
+Quando o servidor não informa que a ferramenta é só de leitura, o Senpai mostra os argumentos e espera a sua confirmação: **Permitir**, **Permitir nesta conversa** ou **Recusar**. Se você recusar, a ferramenta não é chamada.
+
+### Mudar ou remover
 
 Para mudar ou apagar um servidor, clique no ícone **Editar**. Lá ficam **Remover servidor** e **Salvar servidor**.
 

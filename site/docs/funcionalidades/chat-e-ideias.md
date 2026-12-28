@@ -60,10 +60,29 @@ O botão **Pedir mudança**, em Requisitos e decisões e nas features, abre o ch
 
 A aba **Ideias** guarda várias conversas por projeto, na lista **Conversas**.
 
-1. Escreva em *Escreva sua mensagem…* e envie.
+1. Escreva na caixa da mensagem e envie.
 2. Use **Anexar arquivos** para mandar arquivos à conversa. Os formatos são os de Documentos, mais .csv.
-3. Use **MCP** para ligar servidores MCP à conversa. Veja [Servidores MCP](../configuracao/mcp-skills-stacks.md#servidores-mcp).
+3. Use **MCP** para marcar os servidores que a conversa pode consultar, ou digite <kbd>/</kbd> para escolher uma ferramenta. Veja [Consultar numa conversa](../configuracao/mcp-skills-stacks.md#consultar-numa-conversa).
 4. Use **Agente e modelo** para escolher outro agente só nesta conversa, ou **Usar padrão do app**.
+
+A faixa acima da mensagem mostra o que o agente consulta: os documentos, o código (numa evolução) e os servidores MCP. Clique num item para abrir a aba ou o painel dele. O selo **Somente leitura** lembra que o agente só lê o projeto.
+
+### Responder a uma pergunta
+
+Quando o agente faz uma pergunta, ela aparece num cartão no fim da resposta, com o que ela esclarece escrito acima.
+
+1. Marque uma das respostas sugeridas. Algumas perguntas aceitam mais de uma.
+2. Se nenhuma servir, ou para completar, escreva no campo **Outra resposta, ou um complemento…**.
+3. Clique em **Responder**.
+
+A caixa da mensagem continua valendo: você pode ignorar o cartão e escrever como sempre. Só o cartão da última resposta aceita marcação; os anteriores mostram o que você escolheu. A resposta do cartão vai sozinha, sem os anexos nem a ferramenta escolhida no <kbd>/</kbd>, que ficam para a próxima mensagem escrita.
+
+Para encerrar as perguntas, o cartão tem duas saídas:
+
+- **Decida você**: o agente escolhe a resposta mais plausível, registra como hipótese e segue.
+- **Chega de perguntas, resumir**: gera o resumo da conversa, igual ao botão **Resumir**.
+
+O agente pergunta só sobre o assunto da conversa e para quando ele estiver claro. Não há um número fixo de perguntas.
 
 ### Enviar para Documentos
 

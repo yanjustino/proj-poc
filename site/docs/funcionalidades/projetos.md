@@ -46,7 +46,7 @@ Na barra lateral **Projetos**, clique em **+** (**Novo projeto**). O modal tem d
 
 ## A área de trabalho
 
-A área de trabalho abre em tela cheia. À esquerda fica a barra **Projetos**, com a busca **Buscar projeto** e os ícones **Novo projeto**, **Abrir projeto…**, **Abrir pasta do projeto…** e **Importar projeto…**.
+A área de trabalho abre em tela cheia. No Windows, abre maximizada, e a barra de tarefas continua à vista. À esquerda fica a barra **Projetos**, com a busca **Buscar projeto** e os ícones **Novo projeto**, **Abrir projeto…**, **Abrir pasta do projeto…** e **Importar projeto…**.
 
 Cada projeto abre numa aba. Dentro dele, as abas são:
 

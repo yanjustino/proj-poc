@@ -17,7 +17,7 @@ const sidebars = {
       link: {
         type: 'generated-index',
         title: 'Funcionalidades',
-        description: 'Cada funcionalidade do Senpai 0.3.10: para que serve, onde fica e como usar.',
+        description: 'Cada funcionalidade do Senpai 0.3.13: para que serve, onde fica e como usar.',
         slug: '/funcionalidades',
       },
       items: [

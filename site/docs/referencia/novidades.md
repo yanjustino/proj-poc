@@ -1,10 +1,66 @@
 ---
 sidebar_position: 2
 title: Novidades
-description: O que mudou no Senpai 0.3.10 e nas versões anteriores da série 0.3.
+description: O que mudou no Senpai 0.3.13 e nas versões anteriores da série 0.3.
 ---
 
 # Novidades
+
+## 0.3.13
+
+*28/12/2026. Windows, Mac e Linux.*
+
+A versão muda o jeito de o agente perguntar na aba Ideias. Tem tudo da 0.3.12.
+
+### A pergunta do agente como formulário
+
+Quando o agente faz uma pergunta, ela aparece num cartão: as respostas sugeridas para marcar, um campo para outra resposta ou um complemento, e o botão **Responder**. O cartão mostra em poucas palavras o que a pergunta esclarece. A caixa da mensagem continua valendo. Veja [Responder a uma pergunta](../funcionalidades/chat-e-ideias.md#responder-a-uma-pergunta).
+
+### Duas saídas para o ciclo de perguntas
+
+Todo formulário aberto tem **Decida você**, em que o agente escolhe a resposta mais plausível e a registra como hipótese, e **Chega de perguntas, resumir**, que gera o resumo da conversa na hora.
+
+### Perguntas só sobre o assunto da conversa
+
+O agente pergunta só sobre o assunto de cada conversa, o mínimo para ele ficar claro, e para quando estiver claro. Um projeto pode ter conversas de assuntos diferentes, e cada uma segue o seu.
+
+## 0.3.12
+
+*25/12/2026. Windows, Mac e Linux.*
+
+A versão leva os servidores MCP da empresa para as conversas da aba Ideias. O motor passa a ser o mhl v3.12.1. Tem tudo da 0.3.11.
+
+### Servidores MCP com qualquer agente
+
+As conversas das Ideias consultam servidores MCP locais (stdio) e remotos (HTTP) com Codex, Claude, Devin, Antigravity ou Copilot. Quem chama o servidor é o Senpai, pelo motor mhl, e não o agente. Por isso o cadastro é um só e vale para todos.
+
+Digite <kbd>/</kbd> para escolher uma ferramenta, ou marque um servidor para o agente decidir o que consultar. Uma ferramenta que pode alterar dados só roda depois que você permite. Veja [Consultar numa conversa](../configuracao/mcp-skills-stacks.md#consultar-numa-conversa).
+
+### A mensagem das Ideias num cartão
+
+A caixa da mensagem virou um cartão, com uma faixa que mostra o que o agente consulta: documentos, código (numa evolução) e servidores MCP. Veja [Ideias](../funcionalidades/chat-e-ideias.md#ideias).
+
+### A barra de tarefas do Windows fica à vista
+
+A área de trabalho agora abre maximizada no Windows, sem cobrir a barra de tarefas. No Mac e no Linux, ela continua em tela cheia.
+
+### Python no pacote do Linux
+
+O pacote do Linux impedia que servidores MCP em Python abrissem. Na 0.3.12 eles abrem.
+
+## 0.3.11
+
+*23/12/2026. Windows, Mac e Linux.*
+
+A versão deixa mais claras as sugestões do desenho. O motor continua o mhl v3.11.0. Tem tudo da 0.3.10.
+
+### Quem protege cada elemento
+
+Numa visão de componentes, o cartão de sugestão mostrava só **Desenho** e *Veio de fonte de autoridade institucional*. Agora mostra o nome do elemento e **Protegido por** (documento), com o nível de autoridade. Isso vale também para as sugestões que já estavam no projeto.
+
+### Remoções de um mesmo pedido num cartão
+
+Quando um documento pede para remover vários itens protegidos pelo mesmo motivo, as remoções aparecem num cartão só, como **Remove 3 elementos**. O motivo aparece uma vez, e cada item vem numa linha. **Aplicar as 3** e **Descartar as 3** resolvem todas, e o **Descartar** de uma linha mantém só aquele item. Veja [Sugestões](../funcionalidades/requisitos-e-decisoes.md#sugestões).
 
 ## 0.3.10
 

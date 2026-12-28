@@ -53,7 +53,8 @@ O zoom vai de 67% a 200%. As bordas dos painéis podem ser ajustadas com <kbd>�
 | <kbd>Enter</kbd> | Envia |
 | <kbd>Shift</kbd> <kbd>Enter</kbd> | Quebra a linha |
 | <kbd>@</kbd> | No modo Agente, cita um item |
-| <kbd>↑</kbd> <kbd>↓</kbd>, <kbd>Enter</kbd> ou <kbd>Tab</kbd>, <kbd>Esc</kbd> | Navega, escolhe e fecha a lista de itens citáveis |
+| <kbd>/</kbd> | Nas Ideias, abre a lista de ferramentas MCP |
+| <kbd>↑</kbd> <kbd>↓</kbd>, <kbd>Enter</kbd> ou <kbd>Tab</kbd>, <kbd>Esc</kbd> | Navega, escolhe e fecha a lista de itens citáveis ou de ferramentas |
 
 ## Diagramas
 

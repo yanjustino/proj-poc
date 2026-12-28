@@ -43,7 +43,7 @@ Os workflows são lidos de `resources/workflows/` durante o desenvolvimento e in
 | Windows x64 e ARM64 | `scripts/build-windows.sh`, no Mac ou no Linux | Um zip por arquitetura em `dist/`, com compilação cruzada via `cargo-xwin` |
 | Linux x64 | `scripts/build-linux.sh` | Um tar.gz com o AppImage em `dist/`, compilado num container Ubuntu 22.04 |
 
-O cabeçalho de cada script lista o que instalar antes. Depois do build de Linux, `scripts/testar-linux.sh` abre o pacote num Red Hat 9 de teste (AlmaLinux 9, em container) e grava fotos e o resultado em `dist/`.
+O cabeçalho de cada script lista o que instalar antes. Depois do build de Linux, `scripts/testar-linux.sh` abre o pacote num Red Hat 9 de teste (AlmaLinux 9, em container), chama um servidor MCP em Python por ele e grava fotos e o resultado em `dist/`.
 
 ## Esta documentação
 

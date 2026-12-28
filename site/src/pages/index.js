@@ -115,7 +115,7 @@ const RECURSOS = [
   {
     icone: 'tomada',
     titulo: 'Servidores MCP',
-    texto: 'Conecte ferramentas da empresa ao chat e confira, com um teste, se cada servidor responde.',
+    texto: 'Consulte as ferramentas da empresa nas Ideias, com qualquer agente. Um teste mostra se cada servidor responde.',
     to: '/docs/configuracao/mcp-skills-stacks',
   },
   {
@@ -128,23 +128,24 @@ const RECURSOS = [
 
 const NOVIDADES = [
   {
-    titulo: 'Documentos em duas faixas',
+    titulo: 'A pergunta do agente como formulário',
+    texto:
+      'Nas Ideias, cada pergunta vem num cartão com respostas para marcar e um campo de texto livre. Decida você e Chega de perguntas, resumir encerram o ciclo quando você quiser.',
+  },
+  {
+    titulo: 'Da 0.3.12: servidores MCP com qualquer agente',
+    texto:
+      'Digite / nas Ideias para escolher uma ferramenta, ou marque um servidor para o agente decidir. O Senpai faz cada consulta e pede a sua permissão antes de uma ação que pode alterar dados.',
+  },
+  {
+    titulo: 'Da 0.3.11: sugestões que dizem quem protege',
+    texto:
+      'O cartão de uma sugestão do desenho mostra o elemento e o documento que o protege. Remoções de um mesmo pedido viram um cartão só, com Aplicar e Descartar para todas.',
+  },
+  {
+    titulo: 'Da 0.3.10: documentos em duas faixas',
     texto:
       'Vários documentos juntos levam menos tempo: enquanto um é desenhado, o seguinte já é lido. A tela mostra os dois, e cada documento fica pronto assim que termina.',
-  },
-  {
-    titulo: 'Da 0.3.9: motor mhl v3.11.0',
-    texto: 'O motor que roda os workflows lê tudo mais rápido e dá as mesmas respostas. O rodapé do Dot mostra a versão.',
-  },
-  {
-    titulo: 'Da 0.3.8: o topo da tela fica livre',
-    texto:
-      'No Windows, o Dot recolhido fica no ícone da bandeja, como na barra de menus do Mac. Quem prefere a barra preta no topo liga o notch nas Configurações.',
-  },
-  {
-    titulo: 'Da 0.3.8: seletor na frente e Minimizar',
-    texto:
-      'No Windows, o seletor de arquivos abre inteiro, na frente do Dot. E a área de trabalho ganhou o botão –, que na 0.3.9 chega ao Mac e ao Linux.',
   },
 ];
 
@@ -289,10 +290,10 @@ function Novidades() {
       <div className={clsx('container', styles.novidades)}>
         <div className={styles.novidadesIntro}>
           <span className={styles.rotulo}>Novo na {versao}</span>
-          <h2>Vários documentos, menos espera.</h2>
+          <h2>Perguntas que você responde com um clique.</h2>
           <p>
-            A {versao} processa vários documentos em duas faixas, com os mesmos pedidos ao agente, e mantém o motor
-            mhl v3.11.0 da 0.3.9.
+            Na {versao}, a aba Ideias consulta servidores MCP locais e remotos com qualquer agente. No Windows, a área de
+            trabalho deixa a barra de tarefas à vista. O motor agora é o mhl v3.12.1.
           </p>
           <Link className={styles.botaoSecundario} to="/docs/referencia/novidades">
             Todas as novidades

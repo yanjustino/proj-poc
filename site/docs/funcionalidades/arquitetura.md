@@ -96,7 +96,7 @@ O painel abaixo do diagrama diz o que falta:
 - **Pronto para virar backlog.**
 - **Desenho pronto desde** (data) **— o backlog nasce dele.**
 
-As sugestões do desenho, do DER e do mapa ficam no painel **Sugestões**, abaixo do diagrama. As de requisitos, atributos e ADRs ficam em [Requisitos e decisões](requisitos-e-decisoes.md#sugestões).
+As sugestões do desenho, do DER e do mapa ficam no painel **Sugestões**, abaixo do diagrama. Cada cartão diz o elemento e o documento que o protege, e as remoções de um mesmo pedido ficam num cartão só. As de requisitos, atributos e ADRs ficam em [Requisitos e decisões](requisitos-e-decisoes.md#sugestões).
 
 ## Reprocessar desenhos
 
