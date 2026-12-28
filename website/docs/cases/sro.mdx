@@ -1,0 +1,47 @@
+---
+title: SRO
+description: A segunda squad HLP, em um contexto regulatório.
+---
+
+import {Numeros} from '@site/src/components/Barras';
+
+O SRO registra operações de previdência conforme as exigências da Susep. A squad precisa coletar as operações, validá-las, transformá-las para o leiaute regulatório, formar lotes, transmitir e tratar inconsistências.
+
+É a segunda aplicação da HLP e está **em construção**. Ainda não há resultado consolidado de lead time ou de horas.
+
+<Numeros itens={[
+  {valor: '1 de 12', rotulo: 'features ativadas'},
+  {valor: '3 de 3', rotulo: 'itens entregues na sprint 1'},
+  {valor: '0', rotulo: 'transbordos na sprint 1'},
+  {valor: '4', rotulo: 'histórias na meta da sprint 2'},
+]} />
+
+## Por onde a squad começou
+
+**Sprint 1, de 08/12 a 14/12/2026.** O time implantou o banco e o modelo de operações, ocorrências e lotes. A estrutura preserva o registro original e a autoria das alterações, uma base para a rastreabilidade exigida.
+
+**Sprint 2, de 15/12 a 21/12/2026.** A meta trata de decisões técnicas antes das funcionalidades de negócio:
+
+- validar o Radahn para transmitir arquivos;
+- validar o Radahn como BFF, a camada que atende as telas;
+- validar a solução de qualidade de dados para o leiaute da Susep;
+- validar a ferramenta de coleta.
+
+O fechamento da sprint 2 ainda não constava na fonte.
+
+## O que vem depois
+
+| Onda | Conteúdo | Situação em 16/12/2026 |
+| --- | --- | --- |
+| Próxima | Validação para o leiaute, formação de lotes, transmissão e acompanhamento de falhas | Aprovada |
+| Seguinte | Gestão operacional, movimentos mensais, homologação e carga histórica | Em detalhamento |
+
+O planejamento prevê homologação em 04/01/2027 e obrigatoriedade a partir de 01/04/2027. As duas datas dependem de confirmação.
+
+## O que este case acrescenta
+
+A Portabilidade testou a HLP em um fluxo com muitas integrações. O SRO acrescenta um prazo regulatório e a necessidade de provar a origem de cada registro. Também testa o **Radahn** em dois usos concretos.
+
+## Fonte
+
+Portal das Squads HLP, com revisão de 16/12/2026.

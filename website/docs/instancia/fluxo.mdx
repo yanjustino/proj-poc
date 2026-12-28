@@ -1,0 +1,33 @@
+---
+title: Fluxo de ponta a ponta
+description: As seis etapas do ciclo HLP, com papéis, apoio e artefatos.
+---
+
+import Ciclo from '@site/src/components/Ciclo';
+
+O fluxo vai da oportunidade à operação em seis etapas. Selecione uma delas para ver quem responde, o que apoia o trabalho e qual artefato fica registrado.
+
+As fases seguem as cinco atividades do framework de [Pressman e Maxim](../fundamentos/pressman.mdx).
+
+<Ciclo />
+
+## Resumo das etapas
+
+| Etapa | Fase | Artefato |
+| --- | --- | --- |
+| 1. Identificar oportunidade e desejo | Comunicação | Oportunidade qualificada |
+| 2. Explorar e refinar | Planejamento | Requisitos refinados, PRD e plano |
+| 3. Definir artefatos de decisão | Modelagem: análise | C4, ADR, features, histórias e backlog |
+| 4. Modelar no Comitê WAR | Modelagem: design | O COMO FAZER |
+| 5. Construir e entregar | Construção, com testes | Incremento verificável |
+| 6. Implantar e operar | Implantação, entrega e feedback | Evidência de operação |
+
+## O que atravessa o ciclo
+
+Platform Engineers e Data Engineer atuam antes de a demanda existir. A plataforma entrega features, pipelines e facilitadores para que a aplicação já nasça observável, escalável, segura e resiliente. A engenharia de dados cuida de SOR, SOT e SPEC.
+
+## O ciclo se fecha
+
+Os sinais de operação retornam à etapa que precisa deles:
+
+<DiagramaRetorno />

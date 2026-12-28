@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Instalação
-description: Como baixar, instalar, abrir e atualizar o Senpai 0.3.13 no Windows, no Mac e no Linux.
+description: Como baixar, instalar, abrir e atualizar o Senpai 0.3.14 no Windows, no Mac e no Linux.
 ---
 
 import Tabs from '@theme/Tabs';
@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 # Instalação
 
-O Senpai tem pacotes para Windows, Mac e Linux. A versão mais nova é a 0.3.13, nos três sistemas. Ele abre direto, sem conta e sem chave de ativação.
+O Senpai tem pacotes para Windows, Mac e Linux. A versão mais nova é a 0.3.14, nos três sistemas. Ele abre direto, sem conta e sem chave de ativação.
 
 ## Baixe o pacote
 
@@ -52,8 +52,8 @@ No Mac, o Dot mora na **barra de menus**, como o ícone do Senpai, e já começa
 O pacote é um AppImage pensado para o Red Hat 9. Ele já leva a WebKitGTK 4.1, que o Red Hat 8 e 9 não trazem.
 
 ```bash
-tar -xzf Senpai-0.3.13-linux-x64.tar.gz
-./Senpai-0.3.13-linux-x64/Senpai.AppImage
+tar -xzf Senpai-0.3.14-linux-x64.tar.gz
+./Senpai-0.3.14-linux-x64/Senpai.AppImage
 ```
 
 Em sessão Wayland, o Senpai usa o XWayland sozinho. Sem isso, o Dot não conseguiria ficar no topo da tela e por cima das outras janelas.
@@ -89,7 +89,7 @@ Quem vem da 0.3.7: a barra da área de trabalho ganha o botão **–**, que mand
 </TabItem>
 </Tabs>
 
-Para conferir a versão, olhe o canto direito da barra de baixo da área de trabalho: ela mostra **Senpai 0.3.13**.
+Para conferir a versão, olhe o canto direito da barra de baixo da área de trabalho: ela mostra **Senpai 0.3.14**.
 
 ## Confira o arquivo baixado
 
@@ -101,6 +101,6 @@ O Senpai usa o CLI de um agente de IA instalado no seu computador: Codex, Claude
 
 :::note O que ainda não foi testado
 
-Os pacotes de Windows da 0.3.13 foram gerados, mas ainda não foram abertos em nenhum Windows; os da 0.3.12 tinham sido abertos num Windows 11 de teste, numa máquina virtual ARM. O pacote de Linux foi aberto num Red Hat 9 de teste (AlmaLinux 9), não num Red Hat de verdade. O processamento de vários documentos juntos foi medido com o Codex; com o Devin e o Claude, ainda não. As consultas MCP funcionaram nos pacotes dos três sistemas, mas uma conversa inteira com um agente real só foi feita no app de desenvolvimento. O formulário de perguntas das Ideias foi medido só com o Codex; se outro agente não escrever a pergunta no formato esperado, ela aparece em texto. No Linux, servidores MCP que rodam com `npx` ou `uvx` ainda não foram testados. Se algo falhar, veja [Solução de problemas](../referencia/problemas.md).
+Os pacotes de Windows da 0.3.14 foram abertos num Windows 11 de teste, numa máquina virtual ARM, não num PC x64 de verdade. O pacote de Linux foi aberto num Red Hat 9 de teste (AlmaLinux 9), não num Red Hat de verdade. O processamento de vários documentos juntos foi medido com o Codex; com o Devin e o Claude, ainda não. As consultas MCP funcionaram nos pacotes dos três sistemas, mas uma conversa inteira com um agente real só foi feita no app de desenvolvimento. O formulário de perguntas das Ideias foi medido só com o Codex; se outro agente não escrever a pergunta no formato esperado, ela aparece em texto. No Linux, servidores MCP que rodam com `npx` ou `uvx` ainda não foram testados. A avaliação das dúvidas foi testada com o Codex no app de desenvolvimento, não dentro de um pacote nem com outro agente. Se algo falhar, veja [Solução de problemas](../referencia/problemas.md).
 
 :::

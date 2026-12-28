@@ -1,10 +1,41 @@
 ---
 sidebar_position: 2
 title: Novidades
-description: O que mudou no Senpai 0.3.13 e nas versões anteriores da série 0.3.
+description: O que mudou no Senpai 0.3.14 e nas versões anteriores da série 0.3.
 ---
 
 # Novidades
+
+## 0.3.14
+
+*28/12/2026. Windows, Mac e Linux.*
+
+A versão traz a avaliação das dúvidas em aberto antes de gerar o backlog. Tem tudo da 0.3.13.
+
+### Avaliar as dúvidas, uma por vez
+
+O diagnóstico da aba Features ganhou a linha **Dúvidas em aberto**, com o botão **Avaliar dúvidas**. Cada dúvida aparece num cartão com três saídas: **Responder**, **Seguir sem resposta** e **Não é uma dúvida**. **Aplicar respostas** junta as respostas num documento do projeto, e o processamento de sempre fecha as dúvidas e atualiza requisitos, atributos e desenho. Veja [Avaliar as dúvidas em aberto](../funcionalidades/backlog.md#avaliar-as-dúvidas-em-aberto).
+
+### Sim e Não com um clique
+
+Na dúvida que pede só um sim ou um não, **Responder** mostra os botões **Sim** e **Não**. A caixa de texto fica para um complemento, se houver.
+
+### O impacto de avançar sem a resposta
+
+Cada dúvida pode levar um impacto: baixo, médio, alto ou crítico. **Seguir sem resposta** só é guardado com o impacto marcado.
+
+### O contexto da dúvida no cartão
+
+**Ver contexto** mostra, sem sair da tela, por que o agente levantou a dúvida, o trecho do documento e o que o projeto já diz dos itens citados.
+
+### Panorama
+
+O botão **Panorama** mostra em números como estão a descoberta e o refinamento: as dúvidas em aberto depois de cada documento, onde elas estão, a exposição por impacto e as histórias por prontidão.
+
+### Correções
+
+- Um documento que responde várias perguntas da mesma seção agora fecha todas. Antes, a segunda em diante podia ser recusada.
+- Na aba Arquitetura, o cabeçalho e as abas não são mais cortados quando há sugestões pendentes.
 
 ## 0.3.13
 

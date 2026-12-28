@@ -1,0 +1,86 @@
+---
+title: Portabilidade de Entrada
+description: O primeiro case da HLP, com resultados, percurso e limites.
+---
+
+import Barras, {GradeGraficos, Numeros} from '@site/src/components/Barras';
+
+A Portabilidade de Entrada automatiza o caminho de um plano de previdência que chega de outra instituição. O fluxo liga ingestão, qualificação, cadastro, liquidação, conciliação e histórico.
+
+Foi a primeira aplicação da HLP. O experimento cobriu a **construção**, de 19/10 a 11/12/2026, em oito sprints de uma semana.
+
+<Numeros itens={[
+  {valor: '8 de 8', rotulo: 'features do escopo priorizado ativadas'},
+  {valor: '34', rotulo: 'histórias entregues'},
+  {valor: '8', rotulo: 'semanas de construção'},
+  {valor: '3 + 2', rotulo: 'pessoas dedicadas, mais PM e SME compartilhados'},
+]} />
+
+## Esforço
+
+O time dedicado usou 800 horas a menos que o estimado para uma squad tradicional, uma diferença de 45,5%.
+
+<Barras titulo="Horas de construção" itens={[
+  {rotulo: 'Estimado', nota: 'squad tradicional', valor: 1760, texto: '1.760 h', neutro: true},
+  {rotulo: 'Realizado', nota: 'modelo HLP', valor: 960, texto: '960 h'},
+]} />
+
+:::note[Como ler esta comparação]
+O valor de referência é uma estimativa, e não a medição de outra squad. As 960 horas também não incluem PM e SME, que são compartilhados.
+:::
+
+## Onde o case está
+
+<DiagramaCase />
+
+O discovery ficou fora do experimento. A próxima etapa reúne observabilidade, testes de ponta a ponta e validação integrada com dados representativos. Depois dela vem a entrada em produção.
+
+## O percurso
+
+| Sprint | Foco | Resultado |
+| --- | --- | --- |
+| 1 | Fundação técnica | 7 entregas |
+| 2 | Dados e automações | 6 entregas |
+| 3 | Cadastro e liquidação | 5 de 5 histórias entregues |
+| 4 | Liquidação e qualificação | 9 itens entregues, 11 não entregues |
+| 5 | Conciliação, recusas e devoluções | Nenhuma das 6 histórias da meta concluída |
+| 6 | Ingestão e débito técnico | 2 itens entregues, 10 não finalizados |
+| 7 | Recusas e devoluções | 3 das 7 histórias da meta concluídas |
+| 8 | Conciliação e histórico analítico | 3 de 3 histórias da meta concluídas |
+
+O caminho não foi linear. As sprints 4 a 6 acumularam transbordos, ligados à complexidade técnica e a dependências externas, como a integração com o mainframe. Na sprint 8, a meta caiu para três histórias, todas trazidas da sprint anterior, e o time concluiu as três.
+
+## Lead time
+
+O tempo médio foi de **4,1 dias por história** e **16,9 dias por feature**. Ele cresceu ao longo do projeto.
+
+<GradeGraficos>
+<Barras titulo="Histórias, em dias" itens={[
+  {rotulo: 'Outubro', nota: '11 itens', valor: 2.4, texto: '2,4 dias'},
+  {rotulo: 'Novembro', nota: '17 itens', valor: 3.1, texto: '3,1 dias'},
+  {rotulo: 'Dezembro', nota: '6 itens', valor: 10.3, texto: '10,3 dias'},
+]} />
+<Barras titulo="Features, em dias" itens={[
+  {rotulo: 'Outubro', nota: '1 item', valor: 8, texto: '8,0 dias'},
+  {rotulo: 'Novembro', nota: '4 itens', valor: 15.3, texto: '15,3 dias'},
+  {rotulo: 'Dezembro', nota: '3 itens', valor: 22, texto: '22,0 dias'},
+]} />
+</GradeGraficos>
+
+Dezembro reúne poucas entregas. Entre elas estão histórias que vinham de sprints anteriores e dependiam de integrações complexas. Os dois gráficos usam escalas próprias.
+
+## Como os riscos foram tratados
+
+A squad acompanhou quatro riscos, cada um com responsável, próxima ação e um **gatilho** que indicaria a passagem de risco a bloqueio. Três foram encerrados durante a construção.
+
+O quarto continua em monitoramento: os testes usavam dados simulados, e a validação integrada precisa de uma massa que represente a operação real.
+
+## O que ficou fora
+
+- Duas features foram despriorizadas e não entram no total de oito.
+- Cinco histórias foram canceladas.
+- Um débito técnico da liquidação e a preparação dos dados de teste seguiram para a próxima etapa.
+
+## Fonte
+
+Portal das Squads HLP, com indicadores de 11/12/2026 e revisão de 16/12/2026.

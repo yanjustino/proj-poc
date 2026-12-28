@@ -1,7 +1,7 @@
 ---
 sidebar_position: 0
 title: Download
-description: Baixe o Senpai 0.3.13 para Windows, Mac ou Linux.
+description: Baixe o Senpai 0.3.14 para Windows, Mac ou Linux.
 ---
 
 import Downloads from '@site/src/components/Downloads';
@@ -10,9 +10,9 @@ import TabItem from '@theme/TabItem';
 
 # Download
 
-**Senpai 0.3.13** para Windows, Mac e Linux. Escolha o pacote do seu computador. Ele abre direto, sem conta e sem chave de ativação.
+**Senpai 0.3.14** para Windows, Mac e Linux. Escolha o pacote do seu computador. Ele abre direto, sem conta e sem chave de ativação.
 
-Na 0.3.13, a pergunta do agente na aba Ideias vira um formulário, com opções para marcar, texto livre e duas saídas para encerrar as perguntas. Veja as [novidades](../referencia/novidades.md).
+Na 0.3.14, as dúvidas que os documentos deixaram em aberto são avaliadas uma por vez antes de gerar o backlog, e um panorama mostra em números como estão a descoberta e o refinamento. Veja as [novidades](../referencia/novidades.md).
 
 <Downloads />
 
@@ -32,31 +32,31 @@ Cada pacote tem um SHA-256, mostrado no cartão dele. Calcule o do arquivo baixa
 <TabItem value="windows" label="Windows" default>
 
 ```powershell
-Get-FileHash .\Senpai-0.3.13-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Senpai-0.3.14-windows-x64.zip -Algorithm SHA256
 ```
 
 </TabItem>
 <TabItem value="mac" label="Mac">
 
 ```bash
-shasum -a 256 Senpai-0.3.13-macos-arm64.dmg
+shasum -a 256 Senpai-0.3.14-macos-arm64.dmg
 ```
 
 </TabItem>
 <TabItem value="linux" label="Linux">
 
 ```bash
-sha256sum Senpai-0.3.13-linux-x64.tar.gz
+sha256sum Senpai-0.3.14-linux-x64.tar.gz
 ```
 
 </TabItem>
 </Tabs>
 
-No Mac e no Linux, dá para conferir com a [lista de somas](pathname:///downloads/0.3.13/Senpai-0.3.13-SHA256SUMS.txt). Baixe a lista para a mesma pasta do pacote e rode:
+No Mac e no Linux, dá para conferir com a [lista de somas](pathname:///downloads/0.3.14/Senpai-0.3.14-SHA256SUMS.txt). Baixe a lista para a mesma pasta do pacote e rode:
 
 ```bash
-shasum -a 256 -c --ignore-missing Senpai-0.3.13-SHA256SUMS.txt   # Mac
-sha256sum -c --ignore-missing Senpai-0.3.13-SHA256SUMS.txt       # Linux
+shasum -a 256 -c --ignore-missing Senpai-0.3.14-SHA256SUMS.txt   # Mac
+sha256sum -c --ignore-missing Senpai-0.3.14-SHA256SUMS.txt       # Linux
 ```
 
 A resposta deve ser o nome do pacote seguido de `OK`. O `--ignore-missing` pula os pacotes que você não baixou.

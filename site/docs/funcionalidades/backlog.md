@@ -25,7 +25,8 @@ Cada item tem uma etiqueta: **Bloqueia**, **Recomendado**, **Em andamento** ou *
 
 | Bloqueia | Recomendado |
 | --- | --- |
-| Documentos não processados | Base técnica com mudanças não aplicadas |
+| Documentos não processados | Dúvidas em aberto (com **Avaliar dúvidas**) |
+| | Base técnica com mudanças não aplicadas |
 | Processamento interrompido | Conformidade do desenho C4 (com **Corrigir**) |
 | Sugestões pendentes | Lacunas do desenho |
 | Nome do sistema | DER não gerado ou desatualizado |
@@ -41,6 +42,39 @@ Cada linha tem o botão que resolve: **Revisar**, **Corrigir**, **Gerar mapa**, 
 Sem mapa de contextos, o backlog não sabe em que módulo cada item mexe. Sem visão dinâmica, não sabe por quais contêineres o requisito passa.
 
 :::
+
+## Avaliar as dúvidas em aberto
+
+Os documentos deixam perguntas sem resposta nos requisitos, nos atributos de qualidade, no desenho e no DER. A linha **Dúvidas em aberto** do diagnóstico conta quantas são e quantas você já avaliou. Ela é uma recomendação: o backlog pode ser gerado sem as respostas.
+
+**Avaliar dúvidas** abre uma dúvida por vez. O cartão diz de que documento ela veio, onde está anotada e que itens cita. Cada dúvida tem três saídas:
+
+| Saída | O que acontece |
+| --- | --- |
+| **Responder** | Você escreve a resposta como uma decisão. Na dúvida de sim ou não, os botões **Sim** e **Não** bastam, e o texto vira um complemento opcional. |
+| **Seguir sem resposta** | O backlog nasce com a dúvida anotada na feature que ela afeta. Só é guardado com o impacto marcado. |
+| **Não é uma dúvida** | A anotação sai do projeto e não vai para o backlog. |
+
+As teclas **1**, **2** e **3** escolhem a saída; **S** e **N** respondem sim ou não.
+
+- **Impacto de avançar sem a resposta:** baixo, médio, alto ou crítico. Pode ser marcado em qualquer dúvida e é obrigatório para seguir sem resposta.
+- **Ver contexto** (tecla **C**): mostra por que o agente levantou a dúvida, o trecho do documento e o que o projeto já diz dos itens citados. Começa recolhido.
+- **Aplicar respostas:** junta as respostas num documento do projeto, chamado *Respostas às dúvidas* com a data, e o põe na fila. O processamento de sempre fecha as dúvidas e atualiza requisitos, atributos e desenho.
+
+:::note Itens institucionais
+
+Uma resposta que muda um item institucional ou obrigatório chega como sugestão pendente, igual à de qualquer documento.
+
+:::
+
+### Panorama
+
+O botão **Panorama**, no diagnóstico, na avaliação e no cabeçalho do projeto, mostra em números como estão a descoberta e o refinamento:
+
+- **Dúvidas em aberto depois de cada documento**, com quantas cada um abriu e fechou.
+- **Onde as dúvidas estão:** requisitos, atributos, desenho ou DER.
+- **Exposição por impacto:** o que custa avançar sem a resposta, como você marcou, e o estado de cada dúvida.
+- **Refinamento:** as histórias por prontidão para o desenvolvimento.
 
 ## Gerar o backlog
 

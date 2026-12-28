@@ -1,0 +1,69 @@
+---
+title: A base em Pressman
+description: Como o framework de processo de Pressman e Maxim influencia a HLP.
+---
+
+A HLP parte de uma base conhecida da engenharia de software: o framework de processo descrito por Roger Pressman e Bruce Maxim em [*Software Engineering: A Practitioner's Approach*](https://www.mheducation.com/highered/product/Software-Engineering-A-Practitioners-Approach-Pressman) ([Pressman; Maxim, 2020](#referência), 9ª edição).
+
+O framework reúne cinco atividades presentes em qualquer projeto de software: **comunicação, planejamento, modelagem, construção e implantação**. A HLP mantém essa estrutura e define como cada atividade funciona quando a IA participa do trabalho.
+
+## Das cinco atividades às seis etapas
+
+<DiagramaPressman />
+
+A modelagem se divide em duas etapas porque Pressman e Maxim distinguem **análise** e **design**. Na HLP, a análise consolida os artefatos de decisão, e o design acontece no [Comitê WAR](../instancia/comite-war.md).
+
+| Atividade | Em Pressman e Maxim | O que a HLP acrescenta |
+| --- | --- | --- |
+| Comunicação | Entender objetivos e levantar necessidades com os envolvidos | PM, Steward e SME enquadram valor, risco e prioridade |
+| Planejamento | Definir tarefas, riscos, recursos e cronograma | Discovery apoiado por MHL e Senpai, com artefatos versionados |
+| Modelagem | Representar requisitos e projeto antes de construir | C4, ADRs e uma decisão registrada no Comitê WAR |
+| Construção | Gerar código e testar | Radahn ou código tradicional, com agentes governados e testes automatizados |
+| Implantação | Entregar, dar suporte e colher feedback | Caminhos aprovados da plataforma e sinais que voltam ao ciclo |
+
+## O que atravessa o processo
+
+O framework também descreve **atividades guarda-chuva**, que acompanham o projeto inteiro. A HLP as trata como parte da governança.
+
+| Atividade guarda-chuva | Onde aparece na HLP |
+| --- | --- |
+| Acompanhamento e controle do projeto | Planning, fóruns e registro das sprints |
+| Gestão de riscos | Riscos com responsável, próxima ação e gatilho, como na [Portabilidade de Entrada](../cases/portabilidade-de-entrada.mdx#como-os-riscos-foram-tratados) |
+| Garantia da qualidade | [Engenharia da Qualidade](../instancia/governanca.md) em todo o ciclo |
+| Revisões técnicas | Comitê WAR e revisão por pares |
+| Medição | [Quatro lentes](../cases/medir-resultados.md) para avaliar resultados |
+| Gestão de configuração | Requisitos, decisões, especificações e código versionados |
+| Gestão da reutilização | Componentes do Radahn e paved roads |
+| Preparação de artefatos | Uma saída definida para cada etapa |
+
+## Processo, métodos e ferramentas
+
+Pressman e Maxim apresentam a engenharia de software como uma tecnologia em camadas. O foco em qualidade sustenta o processo, os métodos e, por fim, as ferramentas.
+
+A HLP segue um raciocínio próximo. Seus [três níveis](./niveis.md) colocam os princípios e o processo antes da cadeia técnica, para que a escolha de uma ferramenta não defina a forma de trabalhar.
+
+## Adaptar faz parte
+
+O framework não impõe um fluxo único. As atividades podem ocorrer em sequência, em iterações ou em paralelo, conforme o projeto. Essa ideia aparece na HLP como [instância](../instancia/configurar.md): cada iniciativa ajusta papéis, gates e evidências ao seu contexto.
+
+:::note[Sobre esta leitura]
+As cinco atividades, as atividades guarda-chuva e as camadas vêm da obra, apresentadas no capítulo 1, *Software and Software Engineering*. A correspondência com as práticas da HLP é uma interpretação desta documentação.
+:::
+
+## Referência
+
+PRESSMAN, Roger S.; MAXIM, Bruce R. **Software engineering: a practitioner's approach**. 9. ed. New York: McGraw-Hill Education, 2020. ISBN 978-1-259-87297-6.
+
+Para citar em trabalhos com BibTeX:
+
+```bibtex
+@book{pressman2020software,
+  author    = {Pressman, Roger S. and Maxim, Bruce R.},
+  title     = {Software Engineering: A Practitioner's Approach},
+  edition   = {9},
+  publisher = {McGraw-Hill Education},
+  address   = {New York},
+  year      = {2020},
+  isbn      = {978-1-259-87297-6}
+}
+```

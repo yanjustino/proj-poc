@@ -128,7 +128,17 @@ const RECURSOS = [
 
 const NOVIDADES = [
   {
-    titulo: 'A pergunta do agente como formulário',
+    titulo: 'Dúvidas avaliadas antes do backlog',
+    texto:
+      'Cada dúvida que os documentos deixaram em aberto vira um cartão: responder, seguir sem resposta ou dizer que não é uma dúvida. Sim e Não resolvem com um clique, e o contexto aparece no próprio cartão.',
+  },
+  {
+    titulo: 'Panorama da descoberta e do refinamento',
+    texto:
+      'Quantas dúvidas cada documento abriu e fechou, onde elas estão, o impacto de avançar sem resposta e as histórias por prontidão, numa tela só.',
+  },
+  {
+    titulo: 'Da 0.3.13: a pergunta do agente como formulário',
     texto:
       'Nas Ideias, cada pergunta vem num cartão com respostas para marcar e um campo de texto livre. Decida você e Chega de perguntas, resumir encerram o ciclo quando você quiser.',
   },
@@ -141,11 +151,6 @@ const NOVIDADES = [
     titulo: 'Da 0.3.11: sugestões que dizem quem protege',
     texto:
       'O cartão de uma sugestão do desenho mostra o elemento e o documento que o protege. Remoções de um mesmo pedido viram um cartão só, com Aplicar e Descartar para todas.',
-  },
-  {
-    titulo: 'Da 0.3.10: documentos em duas faixas',
-    texto:
-      'Vários documentos juntos levam menos tempo: enquanto um é desenhado, o seguinte já é lido. A tela mostra os dois, e cada documento fica pronto assim que termina.',
   },
 ];
 
@@ -290,7 +295,7 @@ function Novidades() {
       <div className={clsx('container', styles.novidades)}>
         <div className={styles.novidadesIntro}>
           <span className={styles.rotulo}>Novo na {versao}</span>
-          <h2>Perguntas que você responde com um clique.</h2>
+          <h2>As dúvidas, avaliadas antes do backlog.</h2>
           <p>
             Na {versao}, a aba Ideias consulta servidores MCP locais e remotos com qualquer agente. No Windows, a área de
             trabalho deixa a barra de tarefas à vista. O motor agora é o mhl v3.12.1.

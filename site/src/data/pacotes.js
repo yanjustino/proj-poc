@@ -4,7 +4,7 @@
 // Para uma versão nova: copie os arquivos de dist/ para static/downloads/<versão>/
 // e atualize esta lista (tamanho em MB decimais, SHA-256 do SHA256SUMS).
 
-export const VERSAO = '0.3.13';
+export const VERSAO = '0.3.14';
 export const DATA = '28/12/2026';
 
 // Onde o arquivo do pacote fica no site.
@@ -17,11 +17,11 @@ export const PACOTES = [
     sistema: 'Windows',
     arq: 'x64',
     para: 'Windows 10 ou 11, PC comum',
-    arquivo: 'Senpai-0.3.13-windows-x64.zip',
-    versao: '0.3.13',
+    arquivo: 'Senpai-0.3.14-windows-x64.zip',
+    versao: '0.3.14',
     formato: '.zip',
     tamanho: '24,4 MB',
-    sha256: 'e340be4b63c61952fe816975b8afbc6ed50adf2be04efe816dd7283a70cbb50d',
+    sha256: 'df846e3bc6a0cf18c53c2ed3db496c274c95e990cd83e96e80ea111ff31b72ac',
     disponivel: true,
   },
   {
@@ -30,11 +30,11 @@ export const PACOTES = [
     sistema: 'Windows',
     arq: 'ARM64',
     para: 'Windows 11 em PC ARM (Snapdragon)',
-    arquivo: 'Senpai-0.3.13-windows-arm64.zip',
-    versao: '0.3.13',
+    arquivo: 'Senpai-0.3.14-windows-arm64.zip',
+    versao: '0.3.14',
     formato: '.zip',
-    tamanho: '23,0 MB',
-    sha256: 'ca326a9de6d9c1942033ee147ef670c081c4d6efa232be8a58db44a920a1897a',
+    tamanho: '23,1 MB',
+    sha256: '4e381dbfae86d14abc977c8d020a9a08f8bde16806608e22fb5962edfd91281e',
     disponivel: true,
   },
   {
@@ -43,11 +43,11 @@ export const PACOTES = [
     sistema: 'macOS',
     arq: 'Apple Silicon',
     para: 'Mac com chip M1 ou mais novo',
-    arquivo: 'Senpai-0.3.13-macos-arm64.dmg',
-    versao: '0.3.13',
+    arquivo: 'Senpai-0.3.14-macos-arm64.dmg',
+    versao: '0.3.14',
     formato: '.dmg',
     tamanho: '22,4 MB',
-    sha256: 'd5bfe6a19e0dfd1725fef71eb96c6f478acad7073ea568927979e2cd428badc8',
+    sha256: '2977ddda98d7a28853a4adb02419ea31c9323ccc9ff2bf74aa8409b88527d71e',
     disponivel: true,
   },
   {
@@ -56,11 +56,11 @@ export const PACOTES = [
     sistema: 'Linux',
     arq: 'x64',
     para: 'glibc 2.34 ou mais nova (Red Hat 9)',
-    arquivo: 'Senpai-0.3.13-linux-x64.tar.gz',
-    versao: '0.3.13',
+    arquivo: 'Senpai-0.3.14-linux-x64.tar.gz',
+    versao: '0.3.14',
     formato: '.tar.gz',
     tamanho: '102,5 MB',
-    sha256: 'ef21e251b242b35cc2cb7b94b2e4aa6ff667308951277740ef41ac8dcf055974',
+    sha256: 'aa0d4d11a1a6aed6d8780d6c507bdc7418919fe04ada4e94855030190758e129',
     disponivel: true,
   },
 ];

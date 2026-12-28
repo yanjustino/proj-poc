@@ -1,0 +1,30 @@
+.ciclo { display: grid; grid-template-columns: minmax(260px, 5fr) 7fr; border: 1px solid var(--hlp-line); border-radius: 12px; overflow: hidden; background: var(--hlp-surface); }
+.trilha { padding: 14px; border-right: 1px solid var(--hlp-line); }
+.etapa { position: relative; display: flex; gap: 14px; align-items: center; width: 100%; padding: 10px 12px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.etapa:hover { background: var(--hlp-soft); }
+.etapa[aria-selected='true'] { background: var(--hlp-tint); }
+.etapa:not(:last-child)::after { content: ''; position: absolute; left: 31px; top: calc(50% + 20px); height: calc(100% - 40px); width: 2px; background: var(--hlp-line); z-index: 1; }
+.etapa[data-feita]::after { background: var(--hlp-orange); }
+.no { position: relative; z-index: 2; flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; border: 2px solid var(--hlp-line); background: var(--hlp-surface); font-size: .85rem; font-weight: 650; }
+.no svg { width: 20px; height: 20px; }
+.etapa[data-feita] .no { border-color: var(--hlp-orange); }
+.etapa[aria-selected='true'] .no { background: var(--hlp-orange); border-color: var(--hlp-orange); color: #1c1a18; }
+.etapa strong { display: block; line-height: 1.25; font-weight: 600; }
+.etapa small { color: var(--hlp-muted); font-size: .85rem; }
+.painel { display: flex; flex-direction: column; padding: 32px 36px 26px; min-height: 420px; }
+.artefato span, .painel dt { color: var(--hlp-muted); font-size: .9rem; font-weight: 400; }
+.artefato strong { display: block; margin: 4px 0 8px; font: 650 clamp(1.8rem, 3.4vw, 2.7rem)/1.08 var(--ifm-heading-font-family); letter-spacing: -.025em; text-wrap: balance; }
+.artefato p { margin: 0; font-size: 1.08rem; }
+.painel dl { display: grid; gap: 18px; margin: 28px 0; padding-top: 24px; border-top: 1px solid var(--hlp-line); }
+.painel dl > div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; }
+.painel dd { margin: 0; }
+.painel dd b { display: block; font-weight: 600; }
+.apoio { display: flex; flex-wrap: wrap; gap: 8px; }
+.apoio span { padding: 2px 10px; border: 1px solid var(--hlp-line); border-radius: 6px; font-size: .92rem; }
+.retorno { margin: auto 0 0; color: var(--hlp-muted); font-size: .95rem; }
+@media (max-width: 860px) {
+  .ciclo { grid-template-columns: minmax(0, 1fr); }
+  .trilha { border-right: 0; border-bottom: 1px solid var(--hlp-line); }
+  .painel { padding: 24px 20px; min-height: 400px; }
+  .painel dl > div { grid-template-columns: 1fr; gap: 4px; }
+}

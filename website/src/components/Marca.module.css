@@ -1,0 +1,10 @@
+.versoes, .cores { list-style: none; margin: 28px 0 36px; padding: 0; display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.versoes li, .cores li { margin: 0; }
+.versoes li > div { display: grid; place-items: center; height: 170px; margin-bottom: 12px; border: 1px solid var(--hlp-line); border-radius: 12px; }
+.versoes img { height: 62px; max-width: 80%; }
+.versoes strong, .versoes li > span { display: block; line-height: 1.4; }
+.versoes li > span { color: var(--hlp-muted); }
+.versoes p { display: flex; gap: 14px; margin: 4px 0 0; }
+.cores { gap: 0; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); overflow: hidden; border: 1px solid var(--hlp-line); border-radius: 12px; }
+.cores li { padding: 70px 16px 14px; }
+.cores strong { display: block; }

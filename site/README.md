@@ -1,6 +1,6 @@
 # Documentação do Senpai
 
-Site de documentação do Senpai 0.3.13, feito com [Docusaurus](https://docusaurus.io/).
+Site de documentação do Senpai 0.3.14, feito com [Docusaurus](https://docusaurus.io/).
 
 ```sh
 npm ci

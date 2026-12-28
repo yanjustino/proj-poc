@@ -1,0 +1,48 @@
+// Discovery governado: o agente propõe, a guarda verifica, uma pessoa aprova.
+// `echo` faz o papel do modelo, então o exemplo roda sem credenciais.
+agent Refinador {
+    command: "echo"
+    guard: {
+        input: [(texto) -> !texto.contains("CPF")]
+    }
+}
+
+workflow Discovery {
+    input demanda: string
+    input aprovado: bool = false
+
+    var proposta = ""
+
+    step Refinar {
+        proposta = Refinador.run(prompt: "Refine a demanda: ${demanda}")
+    }
+
+    step Aprovar {
+        if (!aprovado) {
+            pause("PM, Steward e SME revisam a proposta")
+        }
+    }
+
+    step Registrar {
+        log.info("[discovery] ${proposta}")
+    }
+}
+
+test discovery_exige_aprovacao {
+    describe para_no_gate_humano {
+        var r = Discovery.run(inputs: {demanda: "Reserva de salas"})
+        are_equal(r.state, "paused")
+        are_equal(r.executed, ["Refinar", "Aprovar"])
+    }
+
+    describe segue_quando_aprovado {
+        var r = Discovery.run(inputs: {demanda: "Reserva de salas", aprovado: true})
+        is_true(r.ok)
+        are_equal(r.executed, ["Refinar", "Aprovar", "Registrar"])
+    }
+
+    describe guarda_recusa_dado_pessoal {
+        var r = Discovery.run(inputs: {demanda: "Cliente com CPF 000", aprovado: true})
+        is_true(!r.ok)
+    }
+}

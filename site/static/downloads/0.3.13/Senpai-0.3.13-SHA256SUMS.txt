@@ -1,4 +1,0 @@
-ca326a9de6d9c1942033ee147ef670c081c4d6efa232be8a58db44a920a1897a  Senpai-0.3.13-windows-arm64.zip
-e340be4b63c61952fe816975b8afbc6ed50adf2be04efe816dd7283a70cbb50d  Senpai-0.3.13-windows-x64.zip
-ef21e251b242b35cc2cb7b94b2e4aa6ff667308951277740ef41ac8dcf055974  Senpai-0.3.13-linux-x64.tar.gz
-d5bfe6a19e0dfd1725fef71eb96c6f478acad7073ea568927979e2cd428badc8  Senpai-0.3.13-macos-arm64.dmg
