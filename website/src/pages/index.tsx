@@ -7,12 +7,19 @@ import {DiagramaSquads} from '../components/diagramas';
 import s from './index.module.css';
 
 const pilares = [
-  {letra: 'H', nome: 'Harness', para: '/docs/execucao/mhl', titulo: 'Inteligência sob controle',
+  {letra: 'H', nome: 'Harness', para: '/docs/fundamentos/pilares', titulo: 'Inteligência sob controle',
     texto: 'Contexto, políticas, verificações e supervisão humana orientam o uso de IA. O programa mantém o controle do fluxo.'},
   {letra: 'L', nome: 'Low-Code', para: '/docs/execucao/radahn', titulo: 'Velocidade quando fizer sentido',
     texto: 'Especificações, componentes e integrações reutilizáveis aceleram a construção. Código tradicional continua válido.'},
   {letra: 'P', nome: 'Plataforma', para: '/docs/execucao/plataforma', titulo: 'Base operacional comum',
     texto: 'Autosserviço, implantação, observabilidade e recuperação tornam a entrega repetível.'},
+];
+
+const ferramentas = [
+  {nome: 'Senpai', para: '/docs/execucao/senpai', titulo: 'Do documento ao backlog',
+    texto: 'Transforma documentos e repositórios em arquitetura C4, histórias e um pacote de handoff. O que as fontes deixam em aberto vira pergunta para o time.'},
+  {nome: 'Radahn', para: '/docs/execucao/radahn', titulo: 'Da decisão à aplicação',
+    texto: 'O time declara a API em um arquivo YAML, e o motor a executa sem código por caso de uso. Bancos, filas e integrações já vêm prontos para combinar.'},
 ];
 
 const mudancas = [
@@ -54,7 +61,7 @@ export default function Home(): ReactNode {
         <section className={s.case}>
           <div>
             <h2>A Portabilidade de Entrada foi construída com a HLP.</h2>
-            <p>A primeira squad HLP concluiu o escopo priorizado com 3 pessoas dedicadas, mais PM e SME compartilhados. A próxima etapa é a validação para produção.</p>
+            <p>A primeira squad HLP concluiu o escopo priorizado com 3 pessoas dedicadas, mais PM e SME compartilhados. Agora, o case está em validação para produção.</p>
             <Link className={s.escuro} to="/docs/cases/portabilidade-de-entrada">Ver o case completo</Link>
           </div>
           <dl>
@@ -86,10 +93,24 @@ export default function Home(): ReactNode {
           </div>
         </section>
 
+        <section className={s.secao}>
+          <h2>O Senpai prepara. O Radahn constrói.</h2>
+          <div className={s.ferramentas}>
+            {ferramentas.map((f) => (
+              <Link key={f.nome} to={f.para} className={s.pilar}>
+                <strong>{f.nome}</strong>
+                <h3>{f.titulo}</h3>
+                <p>{f.texto}</p>
+              </Link>
+            ))}
+          </div>
+          <Link to="/docs/execucao/visao-geral">Ver a cadeia de execução</Link>
+        </section>
+
         <section className={`${s.secao} ${s.duas}`}>
           <div>
             <h2>O agente propõe.<br />Uma pessoa aprova.</h2>
-            <p>Em MHL, o ponto de aprovação faz parte do programa. O fluxo para, registra o motivo e só continua quando alguém decide.</p>
+            <p>O MHL é o motor dos workflows de IA. Ele executa os fluxos do Senpai e conduz o trabalho com o Radahn-Agent. Nele, o ponto de aprovação faz parte do programa. O fluxo para, registra o motivo e só continua quando alguém decide.</p>
             <Link to="/docs/execucao/mhl">Ver o exemplo completo, com testes</Link>
           </div>
           <CodeBlock language="js" title="discovery.mh">{gate}</CodeBlock>

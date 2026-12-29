@@ -14,7 +14,7 @@ A HLP trata essas três atividades como o centro da engenharia. Esta página exp
 
 Um modelo trabalha com o que recebe. Se o requisito é ambíguo, a resposta pode parecer boa e ainda assim resolver o problema errado.
 
-Por isso o contexto tem responsável. O **Steward Context Engineer** participa da oportunidade à construção e mantém requisitos, decisões e backlog consistentes. Esses artefatos são versionados, como o código.
+Por isso o contexto tem responsável. O **Steward Context Engineer** participa da oportunidade à construção e mantém requisitos, decisões e backlog consistentes. Esses artefatos são versionados, como o código. O [Senpai](../execucao/senpai.md) apoia esse trabalho: liga cada requisito às fontes e mostra o que elas deixaram sem resposta.
 
 ## O programa conduz, o modelo contribui
 

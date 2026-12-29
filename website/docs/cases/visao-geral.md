@@ -9,7 +9,7 @@ A HLP foi aplicada na construção da **Portabilidade de Entrada**, em Previdên
 | | Portabilidade de Entrada | SRO |
 | --- | --- | --- |
 | Desafio | Automatizar um fluxo com muitas integrações | Cumprir uma exigência regulatória |
-| Situação | Construção concluída | Construção em andamento |
+| Situação | Em validação, com a construção concluída | Construção em andamento |
 | Período | 19/10 a 11/12/2026 | Desde 08/12/2026 |
 | Sprints semanais | 8 concluídas | 1 concluída, segunda em andamento |
 | Features | 8 de 8 do escopo priorizado | 1 de 12 |

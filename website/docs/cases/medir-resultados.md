@@ -9,7 +9,7 @@ A HLP busca reduzir o tempo até a entrega sem elevar falhas, retrabalho ou risc
 | --- | --- | --- |
 | Tempo | Lead time, horas e frequência de implantação | 960 h, frente a 1.760 h estimadas. Lead time médio de 4,1 dias por história |
 | Estabilidade | Falhas de mudança e recuperação | Ainda não medida. Depende da entrada em produção |
-| Qualidade | Testes, defeitos e retrabalho | Parcial. Os fechamentos das sprints 7 e 8 não registram bugs críticos. A validação integrada é a próxima etapa |
+| Qualidade | Testes, defeitos e retrabalho | Parcial. Os fechamentos das sprints 7 e 8 não registram bugs críticos. A validação integrada é a etapa atual |
 | Valor | Feedback de devs, gestores e clientes, além de manutenção | Ainda não medido |
 
 A Portabilidade traz uma evidência favorável sobre o **esforço de construção**. Estabilidade e valor precisam de dados de produção. As [métricas DORA](https://dora.dev/guides/dora-metrics/) ajudam a acompanhar tempo e estabilidade.

@@ -28,9 +28,10 @@ export function GradeGraficos({children}: {children: ReactNode}): ReactNode {
   return <div className={s.grade}>{children}</div>;
 }
 
-export function Numeros({itens}: {itens: {valor: string; rotulo: string}[]}): ReactNode {
+/** Números em evidência. Com `destaque`, dois valores maiores, em laranja. */
+export function Numeros({itens, destaque}: {itens: {valor: string; rotulo: string}[]; destaque?: boolean}): ReactNode {
   return (
-    <dl className={s.numeros}>
+    <dl className={s.numeros} data-destaque={destaque || undefined}>
       {itens.map((i) => <div key={i.rotulo}><dt>{i.rotulo}</dt><dd>{i.valor}</dd></div>)}
     </dl>
   );

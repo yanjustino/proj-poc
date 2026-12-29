@@ -17,6 +17,9 @@
 .numeros > div + div { border-left: 1px solid var(--hlp-line); }
 .numeros dt { color: var(--hlp-muted); font-size: .92rem; font-weight: 400; line-height: 1.35; }
 .numeros dd { margin: 0 0 6px; font: 650 2.2rem/1.1 var(--ifm-heading-font-family); letter-spacing: -.03em; white-space: nowrap; }
+.numeros[data-destaque] { grid-template-columns: 1fr 1fr; }
+.numeros[data-destaque] dd { color: var(--ifm-color-primary); font-size: clamp(2.2rem, 7vw, 3.4rem); }
+.numeros[data-destaque] dt { font-size: 1rem; }
 @media (max-width: 700px) {
   .grade { grid-template-columns: 1fr; gap: 0; }
   .grafico li { grid-template-columns: 88px 1fr; }

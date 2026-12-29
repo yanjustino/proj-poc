@@ -70,6 +70,8 @@ const config: Config = {
           items: [
             {label: 'Fluxo de ponta a ponta', to: '/docs/instancia/fluxo'},
             {label: 'Configurar uma instância', to: '/docs/instancia/configurar'},
+            {label: 'Senpai', to: '/docs/execucao/senpai'},
+            {label: 'Radahn', to: '/docs/execucao/radahn'},
             {label: 'Cases', to: '/docs/cases/visao-geral'},
           ],
         },

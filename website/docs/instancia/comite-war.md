@@ -7,6 +7,8 @@ O Comitê WAR (Well Architecture Review) absorve a demanda de modelagem de todos
 
 <DiagramaWar />
 
+O comitê não começa do zero. O C4, os ADRs e os contratos propostos com o [Senpai](../execucao/senpai.md) servem de ponto de partida para a decisão.
+
 ## Quem participa
 
 | Papel | Contribuição |
@@ -19,5 +21,5 @@ O Comitê WAR (Well Architecture Review) absorve a demanda de modelagem de todos
 
 - A arquitetura decidida, com seus contratos e integrações.
 - Os padrões que a construção deve seguir.
-- O caminho de construção: Radahn, código tradicional ou os dois.
+- O caminho de construção: [Radahn](../execucao/radahn.md), código tradicional ou os dois.
 - Os ADRs e RFCs que explicam as escolhas.

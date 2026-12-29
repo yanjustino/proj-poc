@@ -19,9 +19,10 @@ Adapta a metodologia à necessidade, ao risco, ao produto e à organização. Ca
 
 Implementa as decisões da instância:
 
-- O **MHL** controla e audita os workflows de IA.
-- O **Radahn** expressa e constrói a aplicação.
+- O **Senpai** transforma as fontes em arquitetura, backlog e handoff.
+- O **Radahn** expressa a aplicação em YAML e a executa.
+- O **MHL** é o motor dos workflows de IA: executa os fluxos do Senpai e conduz o trabalho com o Radahn-Agent.
 - O **Operator** materializa a especificação.
 - O **Kubernetes/EKS** fornece a base operacional.
 
-A cadeia recebe as decisões prontas. Ela não redefine papéis nem dispensa gates.
+A cadeia apoia e executa as decisões das pessoas. Ela não redefine papéis nem dispensa gates.

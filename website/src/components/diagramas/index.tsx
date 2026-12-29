@@ -1,9 +1,9 @@
 import type {CSSProperties, ReactNode} from 'react';
 import {
-  Blocks, BookOpenCheck, Boxes, BriefcaseBusiness, CodeXml, Compass, Container, Cpu,
-  CornerUpLeft, Database, DraftingCompass, FileCheck2, GitBranch, Hammer, Landmark,
+  Blocks, BookOpenCheck, Bot, Boxes, Braces, BriefcaseBusiness, CodeXml, Combine, Compass, Container, Cpu,
+  CornerUpLeft, Database, DraftingCompass, FileCheck2, Files, GitBranch, Globe, Hammer, Landmark,
   Layers3, Lightbulb, ListChecks, MessageCircleQuestionMark, MessagesSquare, MoveDown, MoveUp, PackageCheck, Rocket, Route,
-  Ruler, SearchCheck, ServerCog, SlidersHorizontal, UsersRound, Workflow, type LucideIcon,
+  Ruler, SearchCheck, ServerCog, ShieldCheck, SlidersHorizontal, UsersRound, Workflow, type LucideIcon,
 } from 'lucide-react';
 import s from './diagramas.module.css';
 
@@ -16,6 +16,15 @@ function Bloco({icone: Icone, forte}: {icone: LucideIcon; forte?: boolean}) {
 
 function Figura({rotulo, children}: {rotulo: string; children: ReactNode}) {
   return <figure className={s.figura} aria-label={rotulo}><div className={s.quadro}>{children}</div></figure>;
+}
+
+/** Faixa sob o trilho: o motor que sustenta as primeiras `vao` etapas. */
+function Motor({n, vao, children}: {n: number; vao: number; children: ReactNode}) {
+  return (
+    <div className={s.motor} style={{'--n': n, '--vao': vao} as CSSProperties}>
+      <p><Workflow aria-hidden="true" strokeWidth={1.75} /><span><strong>MHL, motor dos workflows</strong>{children}</span></p>
+    </div>
+  );
 }
 
 /** Sequência de etapas com arcos de retorno que partem da última. */
@@ -74,16 +83,59 @@ export function DiagramaRetorno() {
 
 export function DiagramaCadeia() {
   return (
-    <Figura rotulo="Cadeia de execução: MHL, Radahn ou código, Radahn Operator e Kubernetes/EKS">
+    <Figura rotulo="Cadeia de execução: Senpai, Radahn ou código, Radahn Operator e Kubernetes/EKS, com o MHL como motor">
       <Trilho
         nos={[
-          {icone: Workflow, titulo: 'MHL', texto: 'Governa os workflows de IA', destaque: true},
-          {icone: Blocks, titulo: 'Radahn ou código', texto: 'Especifica e implementa'},
+          {icone: FileCheck2, titulo: 'Senpai', texto: 'Prepara arquitetura e backlog', destaque: true},
+          {icone: Blocks, titulo: 'Radahn ou código', texto: 'Especifica e implementa', destaque: true},
           {icone: PackageCheck, titulo: 'Radahn Operator', texto: 'Prepara a entrega'},
           {icone: Container, titulo: 'Kubernetes/EKS', texto: 'Publica e opera'},
         ]}
         retornos={[{para: 0, rotulo: 'logs, métricas e telemetria'}]}
       />
+      <Motor n={4} vao={2}>Executa os workflows do Senpai e conduz o Radahn-Agent</Motor>
+    </Figura>
+  );
+}
+
+export function DiagramaSenpai() {
+  return (
+    <Figura rotulo="Senpai: das fontes à arquitetura, ao backlog e ao handoff, com o MHL como motor">
+      <Trilho nos={[
+        {icone: Files, titulo: 'Fontes', texto: 'Documentos e repositórios'},
+        {icone: DraftingCompass, titulo: 'Arquitetura', texto: 'C4, requisitos e ADRs', destaque: true},
+        {icone: ListChecks, titulo: 'Backlog', texto: 'Features, histórias e planos', destaque: true},
+        {icone: PackageCheck, titulo: 'Handoff', texto: 'Pacote para a construção'},
+      ]} />
+      <Motor n={4} vao={3}>Lê as fontes, atualiza o desenho e gera o backlog</Motor>
+    </Figura>
+  );
+}
+
+export function DiagramaRadahn() {
+  return (
+    <Figura rotulo="Radahn: do COMO FAZER ao Radahn-Agent, à verificação e ao Radahn Operator, com o MHL como motor">
+      <Trilho nos={[
+        {icone: Route, titulo: 'COMO FAZER', texto: 'Decisão do Comitê WAR'},
+        {icone: Bot, titulo: 'Radahn-Agent', texto: 'Ajuda a escrever o radahn.yaml', destaque: true},
+        {icone: SearchCheck, titulo: 'Verificação', texto: 'Revisão por pares e testes'},
+        {icone: PackageCheck, titulo: 'Radahn Operator', texto: 'Prepara a implantação', destaque: true},
+      ]} />
+      <Motor n={4} vao={2}>Conduz o trabalho com o Radahn-Agent</Motor>
+    </Figura>
+  );
+}
+
+export function DiagramaRequisicao() {
+  return (
+    <Figura rotulo="Radahn: caminho de uma requisição, da entrada à resposta">
+      <Trilho nos={[
+        {icone: Globe, titulo: 'Requisição', texto: 'Chega a uma rota'},
+        {icone: ShieldCheck, titulo: 'Validação', texto: 'Parâmetros e regras'},
+        {icone: Workflow, titulo: 'Passos', texto: 'Bancos, APIs e filas', destaque: true},
+        {icone: Combine, titulo: 'Agregação', texto: 'Junta e transforma'},
+        {icone: Braces, titulo: 'Resposta', texto: 'JSON para quem chamou'},
+      ]} />
     </Figura>
   );
 }
@@ -93,8 +145,8 @@ export function DiagramaCase() {
     <Figura rotulo="Situação da Portabilidade de Entrada por etapa">
       <Trilho nos={[
         {icone: SearchCheck, titulo: 'Discovery', texto: 'Fora do experimento'},
-        {icone: Hammer, titulo: 'Construção', texto: 'Concluída com HLP', destaque: true},
-        {icone: ListChecks, titulo: 'Validação', texto: 'Próxima etapa'},
+        {icone: Hammer, titulo: 'Construção', texto: 'Concluída com HLP'},
+        {icone: ListChecks, titulo: 'Validação', texto: 'Etapa atual', destaque: true},
         {icone: Rocket, titulo: 'Produção', texto: 'Depois da validação'},
       ]} />
     </Figura>
@@ -147,7 +199,7 @@ export function DiagramaNiveis() {
   const niveis = [
     {icone: Compass, tom: 'claro' as const, titulo: 'Metodologia HLP', texto: 'Princípios, processo e critérios de decisão'},
     {icone: SlidersHorizontal, tom: 'laranja' as const, titulo: 'Instância do processo', texto: 'Papéis, gates, políticas e evidências'},
-    {icone: Cpu, tom: 'escuro' as const, titulo: 'Cadeia de execução', texto: 'MHL, Radahn, Operator e Kubernetes/EKS'},
+    {icone: Cpu, tom: 'escuro' as const, titulo: 'Cadeia de execução', texto: 'Senpai, Radahn, Operator e Kubernetes/EKS, com o MHL como motor'},
   ];
   const ligacoes = [
     {desce: 'orienta', sobe: 'resultados e PDCA'},

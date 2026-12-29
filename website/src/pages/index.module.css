@@ -25,6 +25,9 @@
 .pilar strong { display: block; margin: 20px 0 14px; color: var(--ifm-color-primary); }
 .pilar h3 { font-size: 1.35rem; }
 .pilar p { margin: 0; }
+.ferramentas { display: grid; grid-template-columns: repeat(2, 1fr); margin-bottom: 28px; border-block: 1px solid var(--hlp-line); }
+.ferramentas strong { margin-top: 0; font-size: 1.1rem; }
+.ferramentas h3 { font-size: 1.7rem; }
 .duas { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: center; }
 .duas > * { min-width: 0; }
 .duas h2 { margin-bottom: 20px; font-size: clamp(2rem, 3.6vw, 2.9rem); }
@@ -48,7 +51,7 @@
   .case dt, .case dd { grid-column: 1; grid-row: auto; }
   .case dl > div { display: flex; flex-direction: column-reverse; align-items: flex-start; }
   .mudancas > div { grid-template-columns: 1fr; gap: 6px; }
-  .pilares { grid-template-columns: 1fr; }
+  .pilares, .ferramentas { grid-template-columns: 1fr; }
   .pilar { padding: 24px 0; }
   .pilar + .pilar { border-left: 0; border-top: 1px solid var(--hlp-line); }
 }

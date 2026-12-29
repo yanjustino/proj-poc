@@ -33,7 +33,7 @@ O valor de referência é uma estimativa, e não a medição de outra squad. As 
 
 <DiagramaCase />
 
-O discovery ficou fora do experimento. A próxima etapa reúne observabilidade, testes de ponta a ponta e validação integrada com dados representativos. Depois dela vem a entrada em produção.
+A construção terminou, e o case está em **validação**. Esta etapa reúne observabilidade, testes de ponta a ponta e validação integrada com dados representativos. Depois dela vem a entrada em produção. O discovery ficou fora do experimento.
 
 ## O percurso
 
@@ -52,7 +52,12 @@ O caminho não foi linear. As sprints 4 a 6 acumularam transbordos, ligados à c
 
 ## Lead time
 
-O tempo médio foi de **4,1 dias por história** e **16,9 dias por feature**. Ele cresceu ao longo do projeto.
+<Numeros destaque itens={[
+  {valor: '4,1 dias', rotulo: 'em média por história'},
+  {valor: '16,9 dias', rotulo: 'em média por feature'},
+]} />
+
+O tempo médio cresceu ao longo do projeto.
 
 <GradeGraficos>
 <Barras titulo="Histórias, em dias" itens={[
@@ -79,7 +84,7 @@ O quarto continua em monitoramento: os testes usavam dados simulados, e a valida
 
 - Duas features foram despriorizadas e não entram no total de oito.
 - Cinco histórias foram canceladas.
-- Um débito técnico da liquidação e a preparação dos dados de teste seguiram para a próxima etapa.
+- Um débito técnico da liquidação e a preparação dos dados de teste seguiram para a validação.
 
 ## Fonte
 

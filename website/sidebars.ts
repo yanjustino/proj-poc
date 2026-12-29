@@ -16,7 +16,7 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category', label: 'Cadeia de execução', collapsed: false,
-      items: ['execucao/visao-geral', 'execucao/mhl', 'execucao/radahn', 'execucao/plataforma'],
+      items: ['execucao/visao-geral', 'execucao/senpai', 'execucao/radahn', 'execucao/mhl', 'execucao/plataforma'],
     },
     {
       type: 'category', label: 'Cases', collapsed: false,

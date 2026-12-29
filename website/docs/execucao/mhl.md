@@ -1,11 +1,22 @@
 ---
 title: MHL
-description: Como a Meta-Harness Language governa workflows de IA na HLP.
+description: O motor que executa os workflows de IA do Senpai e conduz o trabalho com o Radahn-Agent.
 ---
 
-A Meta-Harness Language (MHL) é uma linguagem declarativa para descrever pipelines de agentes de IA. Na HLP, ela é o harness: define os passos, o que cada agente pode receber e devolver e onde uma pessoa precisa decidir.
+A Meta-Harness Language (MHL) é uma linguagem declarativa para descrever pipelines de agentes de IA. Na HLP, ela é o **motor dos workflows de IA**: define os passos, o que cada agente pode receber e devolver e onde uma pessoa precisa decidir.
 
-Senpai, C3PM, IUPops e outras capacidades podem participar desse fluxo controlado.
+## Onde o motor aparece
+
+No dia a dia, o time trabalha com as ferramentas que rodam sobre o MHL:
+
+| Ferramenta | O que o time faz com ela | O que o MHL faz |
+| --- | --- | --- |
+| [Senpai](./senpai.md) | Refina a demanda e prepara arquitetura, backlog e handoff | Executa os workflows que leem as fontes, atualizam o desenho e geram os artefatos |
+| [Radahn](./radahn.md) | Declara APIs em YAML com apoio do Radahn-Agent | Conduz a interação dos Developers com o agente |
+
+Depois de pronta, a API roda no motor do próprio Radahn, sem depender do MHL.
+
+C3PM, IUPops e outras capacidades também podem participar desse fluxo controlado. Você só precisa escrever MHL para criar ou adaptar um workflow. O exemplo a seguir mostra como ele funciona por dentro.
 
 ## Um discovery com aprovação humana
 
@@ -80,7 +91,3 @@ executed 2 step(s)
 ```
 
 O exemplo foi verificado com o MHL 3.12.1. Para instalar e aprender a linguagem, veja o [tour do MHL](https://mh-language.github.io/mhl-core-runtime/tour.html) e o [repositório](https://github.com/mh-language/mhl-core-runtime).
-
-## Onde o Senpai entra
-
-O Senpai transforma documentos e repositórios em arquitetura C4 e em um backlog de histórias. A entrega é um pacote de handoff com especificações, critérios de aceite, contratos e planos de implementação. Na HLP, ele apoia o discovery e a definição dos artefatos de decisão.

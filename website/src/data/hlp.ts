@@ -23,7 +23,7 @@ export const etapas: Etapa[] = [
     nome: 'Explorar e refinar',
     papeis: 'PM, Steward e SME',
     acao: 'Os três conduzem o ciclo de discovery e o refinamento da demanda.',
-    apoio: ['MHL', 'Senpai'],
+    apoio: ['Senpai'],
     artefato: 'Artefatos de planejamento',
     detalhe: 'Requisitos refinados, PRD e plano versionados.',
   },
@@ -50,7 +50,7 @@ export const etapas: Etapa[] = [
     nome: 'Construir e entregar',
     papeis: 'Developers e Steward Context Engineer',
     acao: 'Constroem o low-code e os testes automatizados.',
-    apoio: ['MHL', 'Radahn-Agent'],
+    apoio: ['Radahn-Agent', 'MHL'],
     artefato: 'Incremento verificável',
     detalhe: 'Aplicação versionada e testes automatizados.',
   },
@@ -86,7 +86,7 @@ export const responsabilidades: {
   {
     etapa: 'Discovery e refinamento',
     papeis: ['PM', 'Steward Context Engineer', 'SME de Portfólio'],
-    atividade: 'Os três conduzem o discovery com MHL e Senpai para refinar a demanda e produzir os artefatos de planejamento de forma governada.',
+    atividade: 'Os três conduzem o discovery no Senpai para refinar a demanda e produzir os artefatos de planejamento de forma governada.',
     saida: 'Requisitos refinados e artefatos de planejamento versionados.',
   },
   {
@@ -104,7 +104,7 @@ export const responsabilidades: {
   {
     etapa: 'Delivery e construção',
     papeis: ['Developers', 'Steward Context Engineer'],
-    atividade: 'O time usa o MHL para interagir com o Radahn-Agent, gerar o low-code e realizar o deploy, com revisão por pares e evidências.',
+    atividade: 'O time gera o low-code com o Radahn-Agent, por meio do MHL, e realiza o deploy, com revisão por pares e evidências.',
     saida: 'Aplicação construída, versionada e implantada.',
   },
   {

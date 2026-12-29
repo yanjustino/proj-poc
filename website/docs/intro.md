@@ -20,12 +20,13 @@ O processo se apoia no framework de Pressman e Maxim, uma referência clássica 
 | --- | --- | --- |
 | Metodologia | Princípios, processo e critérios de decisão | [Três níveis](./fundamentos/niveis.md) |
 | Instância | Papéis, gates, políticas e evidências de uma iniciativa | [Fluxo de ponta a ponta](./instancia/fluxo.mdx) |
-| Cadeia de execução | Ferramentas que constroem, implantam e operam | [Visão geral da cadeia](./execucao/visao-geral.md) |
+| Cadeia de execução | Ferramentas que apoiam o refinamento, constroem, implantam e operam | [Visão geral da cadeia](./execucao/visao-geral.md) |
 
 ## Por onde começar
 
 - **Você lidera produto ou negócio.** Veja o [fluxo](./instancia/fluxo.mdx) e o que cada etapa entrega.
-- **Você desenvolve software.** Leia sobre [papéis e premissas](./instancia/papeis.md) e depois sobre o [MHL](./execucao/mhl.md).
+- **Você desenvolve software.** Leia sobre [papéis e premissas](./instancia/papeis.md) e depois sobre o [Radahn](./execucao/radahn.md).
+- **Você refina demandas.** Conheça o [Senpai](./execucao/senpai.md), que leva das fontes ao backlog.
 - **Você decide arquitetura.** Comece pelo [Comitê WAR](./instancia/comite-war.md).
 - **Você quer ver resultados.** Leia o case da [Portabilidade de Entrada](./cases/portabilidade-de-entrada.mdx).
 - **Você quer adotar a HLP.** Siga o guia para [configurar uma instância](./instancia/configurar.md).
