@@ -54,7 +54,7 @@ As telas do Senpai usam um vocabulário próprio. Esta página explica cada term
 
 **Visão dinâmica.** O caminho de um requisito funcional pelos contêineres. Cada uma mora no requisito dela.
 
-**Lacuna.** Uma pergunta que as fontes deixaram em aberto. Não bloqueia o backlog, mas as histórias são geradas sem essa resposta.
+**Dúvida em aberto.** Uma pergunta que as fontes não responderam. No desenho, é um campo vazio, como um contêiner sem tecnologia. Não bloqueia o backlog, mas as histórias são geradas sem essa resposta.
 
 **Desenho pronto.** A marca que você põe quando o desenho foi revisado. Só depois dela o backlog é gerado.
 

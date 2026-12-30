@@ -61,7 +61,7 @@ Quando os documentos terminarem, a **Visão geral** do Dot mostra o próximo pas
 
 1. Clique em **Abrir arquitetura**. A área de trabalho abre na aba **Arquitetura**.
 2. Veja o diagrama de **Contexto** e o de **Contêineres**. Use **Editar desenho** se algo estiver errado.
-3. Abra **N lacunas** para ver as perguntas que as fontes deixaram em aberto. Elas não bloqueiam o backlog.
+3. Na aba **Features**, clique em **Avaliar dúvidas** para responder às perguntas que as fontes deixaram em aberto. Elas não bloqueiam o backlog.
 4. Na aba **Requisitos e decisões**, revise as **sugestões pendentes**: para cada uma, clique em **Aplicar** ou **Descartar**. Sugestões pendentes bloqueiam o backlog.
 
 Detalhes em [Arquitetura](../funcionalidades/arquitetura.md) e [Requisitos e decisões](../funcionalidades/requisitos-e-decisoes.md).

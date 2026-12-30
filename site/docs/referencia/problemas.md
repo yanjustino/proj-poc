@@ -34,6 +34,9 @@ Há execuções em andamento. Espere terminarem ou cancele antes de trocar.
 **O limite de uso do agente foi atingido.**
 A barra de status avisa a partir de 80%. O bloco **Limites** das configurações diz quando a janela reinicia. Diminua o **Paralelismo** para gastar o limite mais devagar.
 
+**"A conexão com o Codex caiu. Reconectando".**
+Não precisa fazer nada: o Codex tenta se reconectar. Se a chamada falhar, o Senpai tenta de novo, até três vezes, e a tela mostra a tentativa em curso. Se a geração do backlog parar, gere de novo: ela segue de onde estava.
+
 ## Servidores MCP
 
 **O servidor aparece como Falhou.**
@@ -44,6 +47,14 @@ Na aba Ideias, clique em **MCP** e em **Testar** para ver o erro. "Executável n
 
 **O servidor esquece o que foi feito na consulta anterior.**
 Cada consulta abre uma conexão nova. Um servidor que depende de lembrar a anterior não funciona no Senpai.
+
+## Links nas Ideias
+
+**O link não abriu.**
+Clique na linha abaixo da resposta para ver o motivo. As causas mais comuns são página com login, site que bloqueia acesso automático e endereço que só responde na VPN. Anexe o conteúdo como arquivo.
+
+**A página veio quase vazia.**
+Algumas páginas só montam o texto com JavaScript. Para lê-las, o Senpai precisa do Chrome, Edge, Chromium ou Brave instalado.
 
 ## Documentos
 
@@ -69,6 +80,9 @@ Solte no Dot ou use **Adicionar fonte** na aba Documentos. No Mac, abra o Dot an
 O Dot pergunta antes de processar de novo um arquivo com o mesmo nome. Use **Adicionar mesmo assim** só se for uma versão nova: processar de novo gasta tokens.
 
 ## Arquitetura e backlog
+
+**Respondi a uma dúvida e ela voltou.**
+Ela aparece como **Respondida, mas não absorvida**, com o motivo quando ele é conhecido. Complete a resposta e aplique de novo. Veja [Aplicar as respostas](../funcionalidades/backlog.md#aplicar-as-respostas).
 
 **"Ainda não pode virar backlog".**
 A aba Features lista o que bloqueia, cada item com o botão que resolve. Os mais comuns são documentos pendentes e sugestões pendentes. Veja [Backlog](../funcionalidades/backlog.md#antes-do-desenho-pronto-o-diagnóstico).

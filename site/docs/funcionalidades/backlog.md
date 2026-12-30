@@ -28,12 +28,12 @@ Cada item tem uma etiqueta: **Bloqueia**, **Recomendado**, **Em andamento** ou *
 | Documentos não processados | Dúvidas em aberto (com **Avaliar dúvidas**) |
 | | Base técnica com mudanças não aplicadas |
 | Processamento interrompido | Conformidade do desenho C4 (com **Corrigir**) |
-| Sugestões pendentes | Lacunas do desenho |
-| Nome do sistema | DER não gerado ou desatualizado |
-| Contêineres | Mapa de contextos não gerado ou desatualizado |
-| Repositório (AS-IS) | Módulos não definidos |
-| Evolução | Requisitos sem visão dinâmica |
-| Decisões arquiteturais | Visões dinâmicas desatualizadas; relações que faltam no desenho |
+| Sugestões pendentes | DER não gerado ou desatualizado |
+| Nome do sistema | Mapa de contextos não gerado ou desatualizado |
+| Contêineres | Módulos não definidos |
+| Repositório (AS-IS) | Requisitos sem visão dinâmica |
+| Evolução | Visões dinâmicas desatualizadas; relações que faltam no desenho |
+| Decisões arquiteturais | |
 
 Cada linha tem o botão que resolve: **Revisar**, **Corrigir**, **Gerar mapa**, **Gerar visões**, **Abrir a Evolução** e outros.
 
@@ -45,7 +45,7 @@ Sem mapa de contextos, o backlog não sabe em que módulo cada item mexe. Sem vi
 
 ## Avaliar as dúvidas em aberto
 
-Os documentos deixam perguntas sem resposta nos requisitos, nos atributos de qualidade, no desenho e no DER. A linha **Dúvidas em aberto** do diagnóstico conta quantas são e quantas você já avaliou. Ela é uma recomendação: o backlog pode ser gerado sem as respostas.
+Os documentos deixam perguntas sem resposta nos requisitos, nos atributos de qualidade, no desenho e no DER. No desenho, a pergunta é o próprio campo vazio: um contêiner sem tecnologia ou uma relação sem protocolo. A linha **Dúvidas em aberto** do diagnóstico conta quantas são e quantas você já avaliou. Ela é uma recomendação: o backlog pode ser gerado sem as respostas.
 
 **Avaliar dúvidas** abre uma dúvida por vez. O cartão diz de que documento ela veio, onde está anotada e que itens cita. Cada dúvida tem três saídas:
 
@@ -59,7 +59,19 @@ As teclas **1**, **2** e **3** escolhem a saída; **S** e **N** respondem sim ou
 
 - **Impacto de avançar sem a resposta:** baixo, médio, alto ou crítico. Pode ser marcado em qualquer dúvida e é obrigatório para seguir sem resposta.
 - **Ver contexto** (tecla **C**): mostra por que o agente levantou a dúvida, o trecho do documento e o que o projeto já diz dos itens citados. Começa recolhido.
-- **Aplicar respostas:** junta as respostas num documento do projeto, chamado *Respostas às dúvidas* com a data, e o põe na fila. O processamento de sempre fecha as dúvidas e atualiza requisitos, atributos e desenho.
+
+### Aplicar as respostas
+
+**Aplicar respostas** junta as respostas num documento do projeto, chamado *Respostas às dúvidas* com a data, e o põe na fila. O processamento de sempre fecha as dúvidas e atualiza requisitos, atributos e desenho. O documento diz de onde cada pergunta veio.
+
+Antes de aplicar, o agente procura **respostas que se contradizem**. Se encontrar, nada é aplicado ainda. Para cada contradição:
+
+- **Mudar** volta à dúvida para você corrigir a resposta;
+- **Não há contradição: valem juntas** mantém as duas.
+
+Se a conferência falhar, você pode **Conferir de novo** ou **Aplicar sem conferir**.
+
+Uma dúvida que continua aberta depois do processamento volta como **Respondida, mas não absorvida**, com o motivo quando ele é conhecido. Complete a resposta e aplique de novo, siga sem ela ou tire a dúvida da lista.
 
 :::note Itens institucionais
 
@@ -79,6 +91,21 @@ O botão **Panorama**, no diagnóstico, na avaliação e no cabeçalho do projet
 ## Gerar o backlog
 
 Clique em **Desenho pronto → Gerar backlog** na aba Arquitetura ou em **Gerar backlog** na aba Features. Durante a geração, o painel do roteiro mostra todas as features planejadas e **N de T prontas**, cada uma como *pronta*, *detalhando*, *na fila* ou *grava no fim*.
+
+Se a geração for interrompida, gere de novo: ela segue do roteiro gravado e não refaz os lotes que já estavam completos. O roteiro é refeito quando muda algo que ele leu, como os requisitos ou o desenho.
+
+Se a conexão com o Codex cair, o painel avisa que está reconectando ou em que tentativa está.
+
+### Enquanto o agente trabalha
+
+A tela de geração mostra:
+
+- **Seu pedido**, quando você pediu uma mudança.
+- **Agora**: a etapa em curso.
+- **O que o agente recebeu**: as partes do projeto que foram no pedido, como os requisitos e o desenho.
+- **O tempo**: quanto já passou e, com duas ou mais gerações parecidas neste projeto, quanto elas levaram. Passar desse tempo não é um erro.
+
+O raciocínio do agente não aparece.
 
 ## A lista de features
 

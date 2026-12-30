@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Arquitetura (hub C4)
-description: Diagramas C4, mapa de contextos, DER, lacunas, edição do desenho e o botão Desenho pronto.
+description: Diagramas C4, mapa de contextos, DER, edição do desenho e o botão Desenho pronto.
 ---
 
 # Arquitetura (hub C4)
@@ -13,7 +13,6 @@ A aba **Arquitetura** reúne o desenho do sistema. Ele nasce das fontes e muda a
 Da esquerda para a direita:
 
 - a **prontidão** do desenho;
-- **N lacunas**, que abre a lista de perguntas em aberto;
 - o atalho para **Documentos**, com quantas fontes foram processadas;
 - **Reprocessar desenhos**;
 - **Desenho pronto → Gerar backlog**.
@@ -37,7 +36,7 @@ As visões dinâmicas não ficam aqui: cada uma mora no requisito funcional dela
 
 Num projeto de evolução, a alternância **AS-IS / TO-BE** mostra o sistema de hoje e o sistema depois da mudança.
 
-<Tela src="/img/telas/dot-arquitetura.webp" legenda="O resumo da Arquitetura no Dot: diagramas, contexto, contêineres e lacunas." />
+<Tela src="/img/telas/dot-arquitetura.webp" legenda="O resumo da Arquitetura no Dot: diagramas, contexto e contêineres. Foto de uma versão anterior: onde se lê Lacunas, hoje aparecem as Dúvidas do desenho." />
 
 ### Navegar no diagrama
 
@@ -77,15 +76,16 @@ Outros recursos do editor:
 
 - **Travado:** marque num item para que fontes novas só *sugiram* mudanças nele.
 - **Detalhar:** cria um diagrama de componentes ou de contêineres a partir de um elemento. **Remover visão** apaga um.
+- **Cartões:** quando falta largura, as linhas das tabelas viram cartões recolhidos. Clique num deles para abrir.
 - Ao sair sem salvar, o Senpai pergunta **Descartar as alterações?**.
 
 Edições manuais também nascem do chat, no modo Agente. Veja [Chat e Ideias](chat-e-ideias.md#modo-agente).
 
-## Lacunas
+## O que falta decidir no desenho
 
-Clique em **N lacunas** para ver as perguntas que os documentos deixaram em aberto. Elas não bloqueiam o backlog, mas as histórias são geradas sem essas respostas.
+O desenho não tem uma lista de lacunas. Quando nenhum documento define a tecnologia de um contêiner ou o protocolo de uma relação, o campo fica vazio, e o vazio vira uma pergunta em [Avaliar as dúvidas em aberto](backlog.md#avaliar-as-dúvidas-em-aberto), na aba Features.
 
-Para fechar uma lacuna, processe um documento que a responda ou responda no chat, no modo Agente. **Editar a lista** muda as lacunas à mão.
+A pergunta some quando o campo é preenchido: por uma resposta sua, por um documento novo ou pelo editor. Ela não bloqueia o backlog.
 
 ## Avisos e prontidão
 

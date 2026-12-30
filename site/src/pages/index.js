@@ -58,7 +58,7 @@ const RECURSOS = [
   {
     icone: 'camadas',
     titulo: 'Arquitetura C4',
-    texto: 'Contexto, contêineres, componentes, visões dinâmicas, DER, mapa de contextos e as lacunas que faltam responder.',
+    texto: 'Contexto, contêineres, componentes, visões dinâmicas, DER, mapa de contextos e as perguntas que faltam responder.',
     to: '/docs/funcionalidades/arquitetura',
   },
   {
@@ -128,29 +128,28 @@ const RECURSOS = [
 
 const NOVIDADES = [
   {
-    titulo: 'Dúvidas avaliadas antes do backlog',
+    titulo: 'Escreva o link, o agente lê a página',
     texto:
-      'Cada dúvida que os documentos deixaram em aberto vira um cartão: responder, seguir sem resposta ou dizer que não é uma dúvida. Sim e Não resolvem com um clique, e o contexto aparece no próprio cartão.',
+      'Nas Ideias, o Senpai abre o link da mensagem e entrega o texto a qualquer agente. Endereço da rede interna só com a sua confirmação.',
   },
   {
-    titulo: 'Panorama da descoberta e do refinamento',
+    titulo: 'Saiba o que está sendo gerado',
     texto:
-      'Quantas dúvidas cada documento abriu e fechou, onde elas estão, o impacto de avançar sem resposta e as histórias por prontidão, numa tela só.',
+      'No lugar do relógio, a tela mostra o seu pedido, a etapa, o que o agente recebeu e quanto gerações parecidas levaram.',
   },
   {
-    titulo: 'Da 0.3.13: a pergunta do agente como formulário',
+    titulo: 'Da 0.3.15: respostas conferidas antes de aplicar',
     texto:
-      'Nas Ideias, cada pergunta vem num cartão com respostas para marcar e um campo de texto livre. Decida você e Chega de perguntas, resumir encerram o ciclo quando você quiser.',
+      'O agente procura respostas que se contradizem. Se achar, nada é aplicado: você muda uma delas ou confirma que valem juntas.',
   },
   {
-    titulo: 'Da 0.3.12: servidores MCP com qualquer agente',
+    titulo: 'Da 0.3.15: você conduz ou o agente pergunta',
     texto:
-      'Digite / nas Ideias para escolher uma ferramenta, ou marque um servidor para o agente decidir. O Senpai faz cada consulta e pede a sua permissão antes de uma ação que pode alterar dados.',
+      'Escolha entre a conversa aberta e a conversa com perguntas. Se o agente parar cedo demais, Continuar perguntando pede a próxima.',
   },
   {
-    titulo: 'Da 0.3.11: sugestões que dizem quem protege',
-    texto:
-      'O cartão de uma sugestão do desenho mostra o elemento e o documento que o protege. Remoções de um mesmo pedido viram um cartão só, com Aplicar e Descartar para todas.',
+    titulo: 'Da 0.3.15: instalador para Windows',
+    texto: 'Além do zip, um instalador que não pede administrador e põe o Senpai no menu Iniciar.',
   },
 ];
 
@@ -295,10 +294,10 @@ function Novidades() {
       <div className={clsx('container', styles.novidades)}>
         <div className={styles.novidadesIntro}>
           <span className={styles.rotulo}>Novo na {versao}</span>
-          <h2>As dúvidas, avaliadas antes do backlog.</h2>
+          <h2>Cole um link e siga a conversa.</h2>
           <p>
-            Na {versao}, a aba Ideias consulta servidores MCP locais e remotos com qualquer agente. No Windows, a área de
-            trabalho deixa a barra de tarefas à vista. O motor agora é o mhl v3.12.1.
+            Na {versao}, o Senpai lê os links que você escreve nas Ideias e entrega o texto a qualquer agente. A tela de
+            geração do backlog mostra o que está acontecendo, no lugar do relógio.
           </p>
           <Link className={styles.botaoSecundario} to="/docs/referencia/novidades">
             Todas as novidades

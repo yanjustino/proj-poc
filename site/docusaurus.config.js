@@ -1,7 +1,7 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
 
-const VERSAO = '0.3.14';
+const VERSAO = '0.3.16';
 
 // O endereço do GitHub Pages pode ser trocado sem mexer no código:
 // SITE_URL=https://docs.empresa.com.br BASE_URL=/ npm run build
@@ -88,7 +88,7 @@ const config = {
       },
       announcementBar: {
         id: `versao-${VERSAO}`,
-        content: `<b>Senpai ${VERSAO}</b> para Windows, Mac e Linux: servidores MCP nas Ideias, com qualquer agente. <a href="${BASE_URL}docs/referencia/novidades">Ver as novidades →</a>`,
+        content: `<b>Senpai ${VERSAO}</b> para Windows, Mac e Linux: links lidos nas Ideias e uma tela de geração que diz o que está acontecendo. <a href="${BASE_URL}docs/referencia/novidades">Ver as novidades →</a>`,
         backgroundColor: '#1a0f07',
         textColor: '#ffd9bd',
         isCloseable: true,

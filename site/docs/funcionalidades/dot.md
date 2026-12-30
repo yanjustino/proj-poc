@@ -57,7 +57,7 @@ Com o Dot aberto e um projeto escolhido, as teclas trocam de seção.
 | <kbd>1</kbd> | **Visão geral** | As quatro etapas do projeto, o **Próximo passo** e o consumo. Veja [Visão geral](visao-geral.md). |
 | <kbd>2</kbd> | **Documentos** | Quantos documentos foram processados, falharam, estão pendentes ou são referência, e a lista de arquivos. |
 | <kbd>3</kbd> | **Requisitos e decisões** | Requisitos, atributos de qualidade, ADRs e contratos, com os avisos de revisão. |
-| <kbd>4</kbd> | **Arquitetura** | Diagramas, elementos de contexto, contêineres e as **Lacunas do modelo**. |
+| <kbd>4</kbd> | **Arquitetura** | Diagramas, elementos de contexto, contêineres e as **Dúvidas do desenho** sem resposta. |
 | <kbd>5</kbd> | **Backlog** | O diagnóstico antes do backlog, ou os números de features e histórias depois dele. |
 | <kbd>6</kbd> | **Chat** | O chat compacto do projeto. Veja [Chat e Ideias](chat-e-ideias.md). |
 
@@ -68,7 +68,7 @@ Outras teclas:
 
 Os atalhos não funcionam enquanto você digita num campo nem com a lista de projetos aberta. Não há atalho global: eles só valem com o Senpai em foco.
 
-<Tela src="/img/telas/dot-arquitetura.webp" legenda="Seção Arquitetura: diagramas, contexto, contêineres e lacunas." />
+<Tela src="/img/telas/dot-arquitetura.webp" legenda="Seção Arquitetura: diagramas, contexto e contêineres. Foto de uma versão anterior: onde se lê Lacunas, hoje aparecem as Dúvidas do desenho." />
 
 ## Soltar arquivos
 

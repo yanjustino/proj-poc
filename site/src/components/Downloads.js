@@ -45,6 +45,7 @@ function Copiar({texto}) {
 
 function Pacote({p, recomendado}) {
   const url = useBaseUrl(caminhoDo(p));
+  const urlInstalador = useBaseUrl(caminhoDo(p, p.instalador?.arquivo));
   return (
     <div className={clsx(styles.pacote, recomendado && styles.recomendado, !p.disponivel && styles.indisponivel)}>
       {recomendado && <span className={styles.selo}>Para este computador</span>}
@@ -72,6 +73,14 @@ function Pacote({p, recomendado}) {
         </span>
       )}
 
+      {p.disponivel && p.instalador && (
+        <a className={clsx(styles.botao, styles.botaoSecundario)} href={urlInstalador} download>
+          <Icone nome="baixar" tamanho={18} />
+          Baixar instalador .exe
+          <span className={styles.tamanho}>{p.instalador.tamanho}</span>
+        </a>
+      )}
+
       <dl className={styles.detalhes}>
         <dt>Arquivo</dt>
         <dd>
@@ -82,6 +91,19 @@ function Pacote({p, recomendado}) {
           <code>{p.sha256}</code>
           <Copiar texto={p.sha256} />
         </dd>
+        {p.instalador && (
+          <>
+            <dt>Instalador</dt>
+            <dd>
+              <code>{p.instalador.arquivo}</code>
+            </dd>
+            <dt>SHA-256</dt>
+            <dd className={styles.sha}>
+              <code>{p.instalador.sha256}</code>
+              <Copiar texto={p.instalador.sha256} />
+            </dd>
+          </>
+        )}
       </dl>
     </div>
   );

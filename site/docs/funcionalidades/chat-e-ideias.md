@@ -16,6 +16,7 @@ O Senpai tem dois chats. O **Chat** conversa sobre o projeto e pode mudar itens 
 | **Conversas** | Uma por projeto | Várias, com lista |
 | **Agente e modelo** | Os do app | Os do app, ou outros só para a conversa |
 | **Servidores MCP** | Não | Sim |
+| **Links na mensagem** | Não são abertos | O Senpai lê a página |
 
 ## Chat
 
@@ -67,6 +68,19 @@ A aba **Ideias** guarda várias conversas por projeto, na lista **Conversas**.
 
 A faixa acima da mensagem mostra o que o agente consulta: os documentos, o código (numa evolução) e os servidores MCP. Clique num item para abrir a aba ou o painel dele. O selo **Somente leitura** lembra que o agente só lê o projeto.
 
+### Quem conduz a conversa
+
+O assunto é livre. O que você escolhe é quem conduz:
+
+| Modo | Como funciona |
+| --- | --- |
+| **Aberta** | Você conduz. O agente responde ao que você pedir. |
+| **Com perguntas** | O agente conduz. Ele pergunta até o assunto ficar claro. |
+
+Uma conversa nova começa em **Aberta**. Dá para trocar no meio: a troca vale a partir da próxima mensagem.
+
+No modo **Com perguntas**, quando o agente para de perguntar, o botão **Continuar perguntando** pede a próxima pergunta sobre o que ele ainda está supondo.
+
 ### Responder a uma pergunta
 
 Quando o agente faz uma pergunta, ela aparece num cartão no fim da resposta, com o que ela esclarece escrito acima.
@@ -82,7 +96,22 @@ Para encerrar as perguntas, o cartão tem duas saídas:
 - **Decida você**: o agente escolhe a resposta mais plausível, registra como hipótese e segue.
 - **Chega de perguntas, resumir**: gera o resumo da conversa, igual ao botão **Resumir**.
 
-O agente pergunta só sobre o assunto da conversa e para quando ele estiver claro. Não há um número fixo de perguntas.
+No modo **Com perguntas**, o agente pergunta só sobre o assunto da conversa e para quando ele estiver claro. Não há um número fixo de perguntas.
+
+### Usar um link
+
+Escreva o link na mensagem, com `http://` ou `https://`. O Senpai abre a página antes de chamar o agente e entrega o texto junto com o seu pedido. Lê páginas, texto e PDF, e funciona com qualquer agente.
+
+Abaixo da resposta, uma linha diz o que foi lido, por exemplo **2 links lidos · 1 link não abriu**. Clique nela para ver os endereços e o motivo do que não abriu.
+
+O texto fica guardado na conversa. Nas perguntas seguintes, não precisa repetir o link.
+
+- **Rede interna:** antes de abrir um endereço da rede da empresa ou do seu computador, o Senpai pergunta. Escolha **Permitir**, **Permitir nesta conversa** ou **Recusar**. O texto da página é enviado ao agente.
+- **Limite:** até 5 links por mensagem. De uma página longa, o agente recebe o começo e pode consultar o resto no arquivo guardado.
+- **Login:** o Senpai não usa os seus acessos do navegador. Uma página com login não abre, ou traz só o texto da tela de entrada. Nesse caso, anexe o conteúdo como arquivo.
+- **Ferramenta MCP:** com uma ferramenta escolhida no <kbd>/</kbd>, o Senpai não abre o link. Ele vai para a ferramenta.
+
+O link não vira uma fonte do projeto. Para isso, adicione a página em [Documentos](documentos.md) ou use **Enviar para Documentos** na resposta.
 
 ### Enviar para Documentos
 

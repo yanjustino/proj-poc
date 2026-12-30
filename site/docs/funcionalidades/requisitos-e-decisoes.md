@@ -48,7 +48,7 @@ Cada cartão traz:
 Para decidir:
 
 1. Leia a proposta e o motivo.
-2. Em conflito, marque **Manter o valor atual deste campo** nos campos que não devem mudar.
+2. Em conflito, marque **Não mudar este campo: fica como está hoje no projeto** nos campos que não devem mudar. O aviso mostra o texto de quando a sugestão foi criada e o de hoje.
 3. Clique em **Aplicar** ou **Descartar**.
 
 Se o item não existe mais, o cartão diz *Este item não existe mais. Não há o que aplicar: descarte a sugestão.*

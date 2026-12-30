@@ -106,6 +106,17 @@
   opacity: 0.75;
 }
 
+.botaoSecundario {
+  margin-top: -0.5rem;
+  background: transparent;
+  border: 1px solid rgba(255, 122, 26, 0.55);
+  color: var(--ifm-color-primary) !important;
+}
+
+.botaoSecundario:hover {
+  background: rgba(255, 122, 26, 0.1);
+}
+
 .botaoDesligado {
   background: transparent;
   border: 1px dashed var(--senpai-borda);

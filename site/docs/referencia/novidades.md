@@ -1,10 +1,68 @@
 ---
 sidebar_position: 2
 title: Novidades
-description: O que mudou no Senpai 0.3.14 e nas versões anteriores da série 0.3.
+description: O que mudou no Senpai 0.3.16 e nas versões anteriores da série 0.3.
 ---
 
 # Novidades
+
+## 0.3.16
+
+*30/12/2026. Windows, Mac e Linux.*
+
+A versão lê os links que você escreve nas Ideias e troca o relógio da tela de geração por informação. Tem tudo da 0.3.15.
+
+### Links nas Ideias
+
+Escreva um link na mensagem e o Senpai abre a página e entrega o texto ao agente. Funciona com qualquer agente e lê páginas, texto e PDF. O texto fica guardado na conversa, para as próximas perguntas e para o resumo. Um endereço da rede interna só abre com a sua confirmação. Veja [Usar um link](../funcionalidades/chat-e-ideias.md#usar-um-link).
+
+### A tela de geração diz o que está acontecendo
+
+Durante uma geração do backlog, a tela mostra o seu pedido, a etapa em curso e o que o agente recebeu. Com duas ou mais gerações parecidas no projeto, ela diz também quanto elas levaram. Veja [Enquanto o agente trabalha](../funcionalidades/backlog.md#enquanto-o-agente-trabalha).
+
+### Correção
+
+- Na 0.3.15, a tela de geração não mostrava a linha de andamento nem o aviso de conexão perdida com o Codex. Os dois voltaram a aparecer.
+
+## 0.3.15
+
+*29/12/2026. Windows, Mac e Linux.*
+
+A versão cuida do que acontece depois que você responde às dúvidas e deixa você escolher quem conduz uma conversa nas Ideias. Tem tudo da 0.3.14.
+
+### As respostas são conferidas antes de aplicar
+
+Ao clicar em **Aplicar respostas**, o agente procura respostas que se contradizem. Se achar, nada é aplicado: a tela mostra as respostas envolvidas e o motivo, e você muda uma delas ou confirma que valem juntas. Veja [Aplicar as respostas](../funcionalidades/backlog.md#aplicar-as-respostas).
+
+### A resposta que não fechou a dúvida
+
+Se o documento de respostas foi processado e a pergunta continuou aberta, ela volta marcada como **Respondida, mas não absorvida**, com o motivo quando o processamento o informa. Antes, ela reaparecia sem explicação.
+
+### De onde veio cada pergunta
+
+O documento *Respostas às dúvidas* agora traz, junto de cada resposta, o documento de origem, o trecho e por que a dúvida foi levantada.
+
+### O desenho sem lista de lacunas
+
+O botão **N lacunas** saiu da aba Arquitetura. Um contêiner sem tecnologia ou uma relação sem protocolo vira uma pergunta em **Avaliar dúvidas**, e ela some quando o campo é preenchido.
+
+### Ideias: conversa aberta ou com perguntas
+
+Cada conversa tem dois modos. Em **Aberta**, você conduz e o agente responde ao que você pedir. Em **Com perguntas**, o agente conduz até o assunto ficar claro. Se ele parar cedo demais, **Continuar perguntando** pede a próxima pergunta. Veja [Quem conduz a conversa](../funcionalidades/chat-e-ideias.md#quem-conduz-a-conversa).
+
+### O backlog continua de onde parou
+
+Uma geração de backlog interrompida segue do roteiro já gravado, sem refazer os lotes que já estavam completos. O roteiro só é refeito se os requisitos, os atributos, as decisões, o desenho, o DER ou a evolução mudarem, ou se você pedir uma mudança.
+
+### Instalador para Windows
+
+Além do zip, o Windows tem um instalador. Ele não pede administrador, cria o atalho no menu Iniciar e pode ser removido pelas Configurações do Windows. Veja [Instalação](../comecar/instalacao.md).
+
+### Outras melhorias
+
+- Numa sugestão em conflito, o aviso mostra o texto de quando ela foi criada e o de hoje no projeto.
+- No editor do desenho, as tabelas viram cartões quando falta largura. Clique num cartão para abrir os campos.
+- Quando a conexão com o Codex cai durante uma geração, a tela avisa e mostra a tentativa em curso. Cada tentativa pode levar até 30 minutos; antes, o limite era de 10.
 
 ## 0.3.14
 
